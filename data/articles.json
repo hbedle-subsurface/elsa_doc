@@ -1,7 +1,2668 @@
 {
- "updated": "2026-12-08T02:47:25+00:00",
+ "updated": "2026-12-15T10:30:11+00:00",
  "threshold": 2,
  "articles": [
+  {
+   "id": "d8014c64a015",
+   "title": "Testing before investing: Japan’s startups urge agrivoltaics trials to reduce farmer adoption risks",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOT00zV0pFdTZQY04wdl9wVTBiZG4xLVJNNE9PZ25MOWpraVRPU0g4SUF1RWoyWTBoQ2tVelpQWVBrcWVHVWhGYXdjdUhKUkxTOHhWUFpicTVMdllsWGhkanhTV3dkNkhMOHBVM3JLU0p4Q1RmUFViNkM5QXM1YlNJMVUyckJ6dVB2OGJxRnBwMnRMdTJUT181RElycUFCclc1VlM2cERTYnhEdUs3ZVZrOHVCLXdWRHo5ZkJmSA?oc=5",
+   "domain": "agnavigator.com",
+   "outlet": "FeedNavigator.com",
+   "published": "2026-12-15",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "agrivoltaics"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "b2bbe634d08c",
+   "title": "South Korea reviews electrical code changes for agrivoltaics, batteries",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYm12YkgwOG52WEJWNWVjS2d3V1FEQjdhVXgzWXVqQ3F4VkJDbXI1aC1najJzbEsyNnhGZV9lRlNwU09xTkJIcmNCR1k3cEZzcGYzeEFkWVdmd2pQckxoTHdxeWlVSmsycEc5bnAzdUFrZlk4QzJ6RFNDcFNXRWFYYVVxNXJhb0F2cDJLN3EyWFo1cWhCT3ppS1NoaGZyQ1dxaVJBcG5TUm4xNl95MnQ4?oc=5",
+   "domain": "pv-magazine.com",
+   "outlet": "pv magazine Global",
+   "published": "2026-12-15",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "agrivoltaics"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "9926dc992c02",
+   "title": "Agrivoltaics – what makes a project bankable?",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWGhqRFR0VWxjRXhhQ2dPX0Jsbmw2UzVUSmtTUVlLU3VhdzhWU3U2SDlDSFU4Rm1DdWloODZ6ZU9DaUZGVnpma2ZPYURiRjd4RlgxclQ3bDlpQ01rZTV1eTZxZjVkWnVyendMMDZhbzBUZmRxSGEwUzdNRXZYSUtBNDlR?oc=5",
+   "domain": "pveurope.eu",
+   "outlet": "pv Europe",
+   "published": "2026-12-15",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "agrivoltaics"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "21feb430f5db",
+   "title": "While the electricity sector defends its own interests, who defends the consumer?",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZy1xVWFkVlJOcHEzaktLdVZXWDRLUnlNd1BQVmlybUswRnBtVDl4VDFobnZYY0MwZWVEUUFBUzMybnZPcGJudThMOTFlQnpNVzM4ZFVza3BpbGZ2ZFc1bWVhV181Nm9hcnVtNm0xbFVKQ1dNa1Vqa3liVHI4d21kVVo3TQ?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-12-14",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "ef6a2b7f7c5c",
+   "title": "The tariff flag should remain green until October 2027, according to consulting firms.",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWbV9MYm42enhTQTI0SGZGMzV3bk5qYXctSldqQ2hZeVRRZ2xnUjJUQko4eVhhb2d2dEE4UWs3SlBWV09wODJqc01XdGVEYlhhYUFCOFpfT1hiN0RIbUxGWnFXbGRUX1RydUg0amtfcHg1T1RuQWk0?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-12-14",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "7367ab7c88b6",
+   "title": "Texas bill aims to cut home insurance costs by helping homeowners pay for stronger roofs",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQd0hSVkNwTU05VnhtTVYtTzdtaTJDS3dzVFpMekdXS293SUxrNHR5d19obmVDRTVlTExGWXNqQ2lxcWVCWWpWUG9wNTFkNm9iUWRPWm9vMG9OM2kzZXhOeHQ3WHFqbmJIdXZ2QUxnMjMxSVNRV0wxVmtZR3BKMlVCcWVncERDejJmbGc?oc=5",
+   "domain": "thecooldown.com",
+   "outlet": "The Cool Down",
+   "published": "2026-12-14",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_siting"
+   ],
+   "states": [
+    "Texas"
+   ],
+   "counties": [],
+   "via_states": [
+    "Texas"
+   ],
+   "cues": [],
+   "score": 1,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "a4e600e64bea",
+   "title": "Spain awards €234 million to 118 agrivoltaic storage projects",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTlc2TjYtTlRDWVlmaWVhWG1NckhDb2RVemNRTFFkU251UkZrLVduX0FiS1gtU3RHWU5lRWd1SG5ta0RPb2Ribm5WV0FPZjY5WU55SEhiYU9nN3c3bUNlZEdNQVlZakFQTzZwODFhNjlxYUM2WmFuTHhlX3o5YkFhTjVzREJoSlc0eGJLb1hVQ3VlTGdValZCRF9QR1JxRndDNHJfY0NEU01lVWYwX1JFbVJmNEp3RkxfNC1N?oc=5",
+   "domain": "solarbytes.info",
+   "outlet": "Solarbytes",
+   "published": "2026-12-14",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "agrivoltaics"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "7c239ec21f71",
+   "title": "Masdar secures agreement for 400 MW floating solar project in Malaysia",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYlV4WmhzZDFUakgxYUdEc0F6VFVaVDBmWk52VkRoMlppWW1Qckg2TzdhV1F2MUYtSDVYVWgtNEFiYWx0R0ZQaUk4NEwySk56T1NROUlwU0NDa2N1T0VHb3d6eTFmT29BQWdYMDBoWjZ4Qy1tZkVRTDItWmdTNEVOM2FWTEhpVndZXy1Idk1fQ2JyZkluSkF4eWtDcDBGdlJBOXhTbzgtWlRORG5Mb052akViZHc5Zw?oc=5",
+   "domain": "energyglobal.com",
+   "outlet": "Energy Global",
+   "published": "2026-12-14",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [
+    "concessions"
+   ],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "55856de2527b",
+   "title": "Masdar Lands PPA for 400 MW Floating Solar Plant on Sarawak’s Murum Hydro Reservoir",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sZHZCVUJJSGJGcE5qQUFkYnBqV1lhOVBLUmEyYTUxSVJMcXFqb3JoYVFZWDdTaERMNDhSaUtEUGtmWk93alVLRXo0ZDRwSzliSEVBQm8tRlRVU2tKblZJMUJDTjdOeFBUNWc?oc=5",
+   "domain": "esgnews.com",
+   "outlet": "ESG News",
+   "published": "2026-12-14",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "6c1a65bcd28f",
+   "title": "Madhya Pradesh Expands Green Energy Capacity with Solar Parks, Floating Solar and Large-Scale Storage Projects",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObmZ5Z3BQbWZCVG5LT3p5MUpnOVRYYzN2Rk9TVDVjeEdlSUZEc2xIVnlZaHdldlFwUlVyb0RvbmtxTmlGVmZrSDlpbUExN3ExZW1PMXgtaFoxU2JjWlhiQ2FtMHpUNzVibjRyYTdLOWwtRjNoZmo4dXMxR0JRczQ3d05QNkFVbGRVWVFZ?oc=5",
+   "domain": "indianmasterminds.com",
+   "outlet": "Indian Masterminds",
+   "published": "2026-12-14",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "203ab80ebe72",
+   "title": "Louisiana’s First Community Solar Farm Opens",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KLTFVbVRhS3dfZjBFS2sxT08xdXNZOUdDQ1Nib0VUNEg4UkVreklyVjhqbEtkcFVzRGZSTm4yVXJFNVZjVnBEaVRUMkljUi1JS0o2eG5YTXFtWkhsV2J3VGhLUHpEVjNDRzZ4NTN4MHowblZoOXlQTk5n?oc=5",
+   "domain": "bizneworleans.com",
+   "outlet": "Biz New Orleans",
+   "published": "2026-12-14",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_siting"
+   ],
+   "states": [
+    "Louisiana"
+   ],
+   "counties": [],
+   "via_states": [
+    "Louisiana"
+   ],
+   "cues": [],
+   "score": 3,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "4ce53dacfdb9",
+   "title": "Lam Dong reviews 8 projects worth $1.74bn including major bauxite development",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV05LbWJKZmQtM0UyZXBBLThZMUowV3VwWjVZZk1ReFZFbGxOUTV5MS10R0hsYW1KMHhxcjItZHlLRXJPclFiZkNLZEdCdGszaklRcHVmQlFXdnVaaEZlcFB6dGNzbFFhZ3NLYm16Tkp4U25nWkV5OHhlWFpPX2c1Slo4V0RqZ1oxbmxLRTdJajc3M2hkRk51VmctNnlkaE95SjV1MlVXNzF4YTNvdWcxekpQaw?oc=5",
+   "domain": "alcircle.com",
+   "outlet": "AL Circle",
+   "published": "2026-12-14",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "148b0a0b067d",
+   "title": "Itaipu breaks record with 3,2 billion MWh and reinforces support for renewable energy sources.",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVXRXR0piZ3RCbDVTNGR6dnFMWWFPeU5YVXNFTmJuaTMtT3JvcHRXLWNkWENaX0EwTGlrMGY4bTJrbUk0a0Qta3hmMlVOc0lqMm42dXpZNTA1aFlvcXp6Sk82N1QtMUlPalFnOXctY0ZjQmI1UU9DMFVlclloUkJYVHR1bVI5TEU?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-12-14",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "7f61eba1efb4",
+   "title": "Indian River County delays vote to protect land from FPL solar farm",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORzA0Yi1QOGRWRmFJTGJJdFhUT3QxRFpoOHZ1aEstRXItV01IckJaTnp5dkpwcjNoVlBKaDRqaG4zSkQ5VVRmWXM3ZExGVzlUak5KeXd2UzhoaWhSWEx0ZmtWNDVYWlR6US1MUGtIbDFOTUM4RjJNQWJKeTRONzQzblpaTQ?oc=5",
+   "domain": "aol.co.uk",
+   "outlet": "AOL.co.uk",
+   "published": "2026-12-14",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_siting"
+   ],
+   "states": [],
+   "counties": [
+    "Indian River County"
+   ],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [],
+   "score": 3,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "09d1bc6abea8",
+   "title": "In a century old Cheshire sand pit, 650 panels float on North Arclid Lake, and silica water once good for nothing powers the quarry beside it",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xMnNYaklVbmowd3NmbF9fRWNjNzRWSXZQMWppb25CS1ZocDZHTnVsbG5hb0FFZmNRVmxjaDFVYTRSMWRkMjNOaHlQaTk0LUE3OXRLT1FlM1ZzdHNiS1NLaVc5eXF1S2lkM2hqbw?oc=5",
+   "domain": "energiesmedia.com",
+   "outlet": "Energies Media",
+   "published": "2026-12-14",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "abee8f94ea3c",
+   "title": "GreenYellow installs plants with DMEGC modules in logistics centers of a food giant in Colombia.",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbV9LenZ4X0Y0dWFMbnZ0S0ZUQmc0MmFnU1EyYWFsSFY5dFZscjh6ZEk3dnkwblVXVGJqbFFiQnB4ZjVHMjVhWHNnMXZyUFU5VXlRdWFTYmRad0Z3TFJycE9LQ0lGcUdDcmxkYVo0dW9aWElTWllUaTlpOVlfVDRMSA?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-12-14",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "0eeaf286ddf1",
+   "title": "German Case Study Finds Agrivoltaics Rules May Favor Energy Interests",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbW5WdlRyTTF1NUppMXJKekNhNWkwTmZtYno1blluRWpwS2p3NlBoM0ZPZGhaemt5anRZRFI2M2FCcjRBV04tU0x5d1ZmTFJHR3VZWGt6UXJfZ3JNbWRwWmZVZUl5NGM2QzhSNjhJOGV3bVJPNkROYjI3ZHJ3dGxHbWFNQnYxOGE4NE1vcW82Zy1neURISmVVdURn?oc=5",
+   "domain": "bioengineer.org",
+   "outlet": "Bioengineer.org",
+   "published": "2026-12-14",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "agrivoltaics"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "0e4f65756057",
+   "title": "Forum of associations in the electricity sector asks Lula to complete Angra 3.",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZE8zOWJMM19MWU5GbEx4QXpqTXZudHNlSTNjbzRkcnI1b0t3ZTFISGdybHBjX1hFaWp3SVAxTjlnbW9DZC16Y3lPU0ZSWU52YkRVLUFCS2RjUGhadmMzRm83Y05pVHQyYVo4V21BY09KTkc4MUk0Y01UM2NfX01HMkRnMnhuTFprdGhEWTk0anlQblJta3FLWWlCN2tyQk9IbmEzODVBV1RNOFhlYzBvQg?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-12-14",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "83f5843b5490",
+   "title": "Floating solar project nears completion in Kollam, commissioning in February",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeTVuUGpUYmZTOXRFMVc3ZENCQ2djTU80NUxnMGlZUEV6NmtXdThkUjF4ZFo0eFFtOW0xd3dIcExkSktQR29Ia25BMEFSZWlnQ0V3RE5Dd1RwMUtTcE5JMVBkYlVnSWJBMGZnaVJ3RUR6TW5SSHotbUl0LTQ1Z05ROWJyYnp6VnJoWFE5VEE0SFVHSnhLdDNMUW5lSmlXTHZMeGZWaUtTaUt6WmQwdEQ1dkhHQmtremhMWTRqMDNib3pfZHJWckpLamhEb0syZ0XSAdwBQVVfeXFMUFFDaGRxQ1Mza1RfdjAzSU5GN1NTWmRILVJLZEc5b3FLMXpZWHpxcnUybXRVN0t4ZUN5YmFnTWQxeFRXdzZvb244c1dlNW02ZVZLUFdhcUFLd0dSSDgydjh6NVVPUFBYenpxN3Z2UUVGT1Uyam1yODBPWWRXRERVYzBBLWVCRFRzZWRoSzYyWXdOX2hYTXlpNzd4bnY2dmwwbXR6Mlc4NHNkVklST1FxRVRDTS1LNEJGSHB5UWlUSUNzUmlSNDZJTGlleVJ6TlpEM1BzazZOSTkyU1M2eA?oc=5",
+   "domain": "newindianexpress.com",
+   "outlet": "The New Indian Express",
+   "published": "2026-12-14",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "46ccc085b902",
+   "title": "Floating solar is on the rise on Ohio reservoirs",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9oZkMyWXNQbXNDZFhyVWRiNllDRHVnM01nODFxYjdrVlVNR3JOXzlvUHlyTEVGajlrcUVzTlNVTTZ3ZnA1N2EzRVFDeXppRFhhb3NyaERidjl1UFBvY2hkS195U1JQNnlkcjMzeHZPVEg2bFlESmdwU1hKNjVCZw?oc=5",
+   "domain": "canarymedia.com",
+   "outlet": "Canary Media",
+   "published": "2026-12-14",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "4c6b6d179bfd",
+   "title": "Fixed-Time Tariff: Associations highlight changes for Distributed Generation I, but point out challenges.",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94T1dvSlV3Q0xfbnNWOVBFc3N1UVk4azdXSGJ2TXdVVnhEcThGbXZObUl4Nm5ra2lKalprTTg5VWtFM1JTWnRNLTJSSXBra09yM2hzbFZmb3V5ZTFVVUJtNXdIZWJvNjYzUGFsZkkwenRoUHZWdm9uT0dKVTk?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-12-14",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "7947ebacdc00",
+   "title": "Farm Bill passes through U.S. House of Representatives",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUElXcWdOOE5Zb3djb1VyMGZBRnpFTlhWdjF0WWZnenlzZi1fUVllbndhU1BqajVJOFlUbnFVRXNqWUFuYVVIa1BVWk1ZOVZQRTBVOThHdFVDeVpHampUZXRoRVVrR3J6ajRVbGRIVFZfVGtyaEFnWTB3bVd6cUJhQ194QnRIVGdnNFlVNGxiaS1CS2s?oc=5",
+   "domain": "solarbuildermag.com",
+   "outlet": "Solar Builder",
+   "published": "2026-12-14",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "agrivoltaics"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "adae26d00e31",
+   "title": "EC allocates €38.2 million for solar projects in Finland and Bulgaria",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb2RwMkk5Q25ObVlhc2t3UUpIOEVvRnl1bF9rOXhOWUZLR0RCcEVsWkQtdWhtaDFiZ0FvOEpOSVVNc1hBZkdkamMtd2dCejFiVHVKQTJ4RWFFbDF4YXRUS2VnamdRWEVhYWl3QUlKekNLWDRHS2xFc3dVcTZsU2M2cnpyTVd3a3lXWGNMQmFTbjZSU0lFYVRiUmFBN3FaOGxjdzJ1R2tnYUw0LWs?oc=5",
+   "domain": "renewablewatch.in",
+   "outlet": "Renewable Watch",
+   "published": "2026-12-14",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_siting"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "12d8eccb43ef",
+   "title": "Community celebrated the first solar farm in New Orleans East",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeXdxQzdhSUJkbHVIWHZUNDJsb1kyc2NFdXFtb0lZYnVZWTFkS3c3LXE5VHh3ZnR5TFhKTVM1RVV0MnRkVl9hWEtadjZGRjczQzFaZEZoa25zN2FlcGNhNFNIMXRpei1OdDJ5R3liSDlRZE41aUFBUzhScnNBeGxWODhUbXJqUkxDTmtYM0pRb0dYdkFPVUF2OA?oc=5",
+   "domain": "veritenews.org",
+   "outlet": "Verite News New Orleans",
+   "published": "2026-12-14",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_siting"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [
+    "Louisiana"
+   ],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "7aa4d22fd478",
+   "title": "AgRadiance launches Atlas mapping 2,697 agrivoltaic projects",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPakN2ak9pRkt4clJwbVoxVlJ6bGhNLVN4YVVMRzU5ZHZKQkFVVVVLc19sNWs2WU13MXN0Ym8xVXoxS1l0RUtBS3JPeUNwRkY4N01oZjN4c0NfTFpEZldDSzRQdWtjOXZaYThNU2Zmc0hQMDF0NElCbnk5Y2J1bWhyNDBXWHBQN0FFN2FWQWx2X21NRW8wOHhlQUNFaWoxWlQ3NGhrODZuRDFldHVzMUtBMVV3eVJlOTQ?oc=5",
+   "domain": "solarbytes.info",
+   "outlet": "Solarbytes",
+   "published": "2026-12-14",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "agrivoltaics"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "48562f692667",
+   "title": "AgRadiance Web Tool assesses agrivoltaic layouts and crop yield",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOHZlUTYycFJVOFNESHFHdDJIUy1lUFhhUHhyWDNSS0c2SEhMejluQzI4Q0NiZjVZYm5YMHJ0dnliREZDN20ycnQwX0N6dEMwVlQ0XzdwYjF1c0xseFk0YW1iOGFYLXlITGRhY1JGWGVtVUgyUE8tMjZHSEFrLWNmOEFiNHF5V2tKelhTQS1oTzlfbTFqamZzNWxJbVZBZ0Q1dHBUVGpZX3ZrWVFNMlBfcG01NFIxdw?oc=5",
+   "domain": "solarbytes.info",
+   "outlet": "Solarbytes",
+   "published": "2026-12-14",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "agrivoltaics"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "a144cd3365a2",
+   "title": "Acwa Signs 25-Year PPA With Indonesia's PLN for 100 MWac Kedungombo Floating Solar Plant",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Tc3VBczRHelBNSlNXcl82eFFiNlVhU09tNklINVRyUnBzdFgzNE9nRlhxMDBhRElPb3VjbGprTGlmdWQ3cnNCV0JMMjVpRGdVR3R2dFJYcTVHRHY5VV96LUFvVmJyQQ?oc=5",
+   "domain": "esgnews.com",
+   "outlet": "ESG News",
+   "published": "2026-12-14",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "201390ad0075",
+   "title": "Louisiana's first community solar farm to bring savings to hundreds of residents",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdG9pSVE2ZWEzN3Q5eHVuUE9IVjJTTzdlVGp0X09aWThmMnp6S3U1N0dxVVQwQ1lzcGNLdFdtSDRuRUVYbl9iY0VQM3JIYm5MT183YXRJbjRZUEFnUUN5V3RFQjM3YzJoMTF3bDBSakFLOU9rRzFxT2V4WXk3VUNielo0TWhHRUJENTM1WExHVWY0bzdab0RwTFNOajdFS29LT2VJUmlvMkZzX1k?oc=5",
+   "domain": "wbrz.com",
+   "outlet": "WBRZ",
+   "published": "2026-12-13",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_siting"
+   ],
+   "states": [
+    "Louisiana"
+   ],
+   "counties": [],
+   "via_states": [
+    "Louisiana"
+   ],
+   "cues": [],
+   "score": 4,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "ac79e4a1ebd8",
+   "title": "A shelter for women experiencing violence receives a donation of a solar energy system.",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5YU9LVjZnM0hjcEpXYkRvVGFXNVhzUTh1WnZBVzhzYmNVLXV4NjhYR3FQc0tXdGZwOEtBTnI2YXF0TGptaGI3czFvNTJVMkpKZFkyUVJoNVpoQTNNUm9HZXQzQWVGZjlXb2xJalZ6ZmpTYU41d1E?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-12-13",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [
+    "tribal"
+   ],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "f914f7b80ccf",
+   "title": "SENAI, Cemig, and Itaipu develop solution to combat cuts in renewable energy generation.",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcVl1alpDanZxSFBoemp0RzZQUTQ5ejVEemJ5NFdIT2pBVEFqVGFZNU55NjJKWDQ2eXpRTFZ1cnlCX25UbjNKbVBmMk9PS25rYW9LODlQNE43X2JTVXJUZkpQeC1lZ1BYd3A2Q3I0eXBhdVRRVmNIQmU3Y2ljcERNb19HcGQtRGI3SWc?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-12-12",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "217f8a3880a5",
+   "title": "Orleans Parish Sheriff's Office. Orleans Parish Sheriff's Office · Original audio.",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVDkxdjlHY1p5X21MUUR4VmpOVVVIUktFUmFJRzVoXzRBaHJEdHpBOWlFNS1WYzFrTmlQTURoanEwRnJuT2dnSUMyeHhMUzYyb3lHTHFIZG5ua3lveVhhZDNvRXVRTndEWGV0MjV0VEswdEczWTA4QkwwbU9jMkptcnJSMA?oc=5",
+   "domain": "facebook.com",
+   "outlet": "Facebook",
+   "published": "2026-12-12",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_siting"
+   ],
+   "states": [],
+   "counties": [
+    "Orleans Parish"
+   ],
+   "via_states": [
+    "Louisiana"
+   ],
+   "cues": [],
+   "score": 1,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "edb23583f4f5",
+   "title": "ONS points to wildfires as the initial cause of the blackout that hit the Northern region.",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaFpld0tMZ2lwbW5PME40bHEwWWEyTzREeDR0UFVQdjMweE5QM01SU0NWZ1IyNk9BQ2hVNUZNQjZBdk8yeG1HMUU0a05mX3J6RjhUNXFPTDV4Z0lZMnJ5TU51WFk0Tmk4LXpNZ1ZmWEJpa2VNYVBpcExYMHVnMmpUZkp1bUZkNGJVNzlFdERFcTM0SWxKTnc?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-12-12",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [
+    "fire_risk"
+   ],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "1c1b29505866",
+   "title": "Land owned by nuns has become the first community solar farm in Louisiana",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNzBKWkxDS2h4cllGNWdRWVRXSVowRmxKakM2Y0hoOG0waFpIV0RMNW01RXhGbWRLS1JneV9RWV82QzdZcFI3dGhnd2NQZ0p4aDlwdDE4NHJBMWo3ckZrd2w0QWVPVDJfRW5vdzRXSjluYUJYRk9TMHZOVEhfQVFBS1VySEpsaVFBcFRVMnZsQzFxZmw2YjYzRFFoemRtalFXN0N0RFUwZG4xd2NtbFJiOXoxanE5Z2lPUWpxWXhn0gHDAUFVX3lxTE43V2t6U2g0TlNJX1BodzlzWXlCbWNFYVBBakt4VTAtMkY2b0ZwSExYdWljT1ZFWGNpY0pXamJXRTVCd1YzMC15WkctSjQtdWtnVHIzZTVfeGJuNndrWksxVEFyem53Nkw2aUkxQjAtU2pFZld1d3NsSFUzRVQ0dnB1d3BCb0hkU2F2MGJkY1B3djJoZ3JKRERRZG93S1NDaGFNRU1HLTktZ09OMDFwN2lDc190cTNNWGs0UF9JQ095ZHpCOA?oc=5",
+   "domain": "wgno.com",
+   "outlet": "WGNO",
+   "published": "2026-12-12",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_siting"
+   ],
+   "states": [
+    "Louisiana"
+   ],
+   "counties": [],
+   "via_states": [
+    "Louisiana"
+   ],
+   "cues": [],
+   "score": 3,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "93a1da547d89",
+   "title": "Elera uses drones and AI to detect faults in solar power plants.",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdzFXUzVFXzFzMFZYaFJTM3FnWkhnOWhFdEF4azNOYTJkRkxyNVUzMHZNTDh0RVZNcjU3TmpKVEFfNkk2M1pVWWNIdC1RdXhoQmNaOUpFdEdpckQzTWk3Q3JNWmhJOGlEYWJpVGo5cV9HZEFBbUs1QXg1aU5RX3JPVWxlRXE?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-12-12",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "afb101c41fb8",
+   "title": "EU selects eight solar projects across Finland and Bulgaria",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS01zQzZ4dkxPRERENGFNaGJUcnFVXy1QMWhmWFJhT3k1NXlJLTMtSnVtckJmdFNWZjJvNkRXMXpXZ3VwaWdWVzlaeHBDUk5GWlF5SGRXRlpnNjNTQzBzWTF3dm4yWUxGRUpnQlhxdGNDRWtwQW45TDRPdHA4NUJCdEZiRFBlSG1kUWFDZE13US1mN21lcVp0dU02ZFh0dEtiSm9CbTljWjRpaTZTcFdr?oc=5",
+   "domain": "solarbytes.info",
+   "outlet": "Solarbytes",
+   "published": "2026-12-12",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_siting"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "c1f8b306ee8d",
+   "title": "Community Solar Farm opens in New Orleans East",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUjNIUmJvT0gzWFBrcVhHNGpwS0IyakZMZWZPOGVhYmxWQm1aekI0d1JJeVIwTC1CUkRqMVF4ZEFDSFRBLVRodkw4NWUzNW1jSTdxS2ZJQ2thSHRrd3ozd2ppTVpqSEwtUC1oTE5jLS16T2tacDFiOWNyeFBhVDQ5bllmR3lBRVlvajFZQ01heU9xSFNQbDlYWXE3R2pWaTlMMlgtbnkyR2ZtMVdjbEpqN3o2VUdOa05zQ1VEVTBjN2RpWlM2YnJpM3hqLTR5Y2M?oc=5",
+   "domain": "wwltv.com",
+   "outlet": "wwltv.com",
+   "published": "2026-12-12",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_siting"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [
+    "Louisiana"
+   ],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "506d701d98ba",
+   "title": "Breaking Ground for a Brighter New Orleans! Together New Orleans, St. Mary’s Academy, the New Orleans City Council, and the Mayor’s Office came together to celebrate the groundbreaking of a community solar farm at St. Mary’s Academy. This initiative mar",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yVVBDQWdibkU2Q0tkbkhXSnBxQlY4QWREMjZkcWZ6c2tUN29xX0ExS3ozNlRURm1Ec0E0QnRpTHhRcEs2dUdSeFZDeFh6eWUyQ2c?oc=5",
+   "domain": "instagram.com",
+   "outlet": "Instagram",
+   "published": "2026-12-12",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_siting"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [
+    "Louisiana"
+   ],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "33aeecfbfcd3",
+   "title": "At Oregon State's Rabbit Hills solar farm, lambs grazing under panels ate 38 percent less grass, yet gained weight exactly like the flock out in the open field",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB5ZG1pX1RqejY5RTJhdEU0QUtrbXVPNjNZbUVjMk5JMmcycTd1R09xendnajM4ejcwSEJZOTlUVU5hTXNVVXJEaFdYRHlPM2twa3VaTHE3eWtGcEpZNTBsY0JUaVFXRkdCSG5YbEstNlFMdTJv?oc=5",
+   "domain": "energiesmedia.com",
+   "outlet": "Energies Media",
+   "published": "2026-12-12",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_siting"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "e29071e688d1",
+   "title": "As Evergy plans new power projects for growing demand from data centers, ratepayer protections are in question",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNVTlJUDI2ZUlZSnQwbkhicW1GckxGRi1MZ29fb2pZbUNkUDZzSG5HVzhxd3MwamcwMDVhMlhTb3lTbk13bjFnazdpMGROend4TU5aSDM4RndYcWFHcFE0VDJ2dl9qb1ZqeGZqNHN1VjZIMU9OUEp2SEctM19CREhmMVFNc2NrUkNOU2N6dmJGWkdHclcwZXpCamtOX3ZBSVZSX2NXcnlvMS1KVUJQcFBtSFpSbzlSOXZXRm1PX3FCX1JoS1JMRU41QzlyM1RmZDRuSzJJdkpPSlY5bmdHbGV0d1EwV28xc3BuZm14d3NybnZKY09iM2tNYQ?oc=5",
+   "domain": "www2.ljworld.com",
+   "outlet": "Lawrence Journal-World",
+   "published": "2026-12-12",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_siting"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [
+    "Kansas",
+    "Missouri"
+   ],
+   "cues": [
+    "benefits_doubt"
+   ],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "f5296947fb4a",
+   "title": "AgRadiance uses AI to map 284 GW of global agrivoltaics capacity, launches web tool",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNDVuZzZ1QWFNZU5TWENWNUdnbjBNb0pTdlFhUExwa2c3dDg0aU9zMy12a2JZbk85YjZGdkRod1VobTZjSnlYX1FjY3BSM3dzNi0zU09jVXU0QTNzTHZDMjgtc2tVbWpCNklzajdrOUNoaEIwU0dyaVdvU2twTTc3SnZmalhoUXQ0aGJYWF9HYjdXT0taeTRfQ05HcjFPa3BQZW42VGVuX1I5eGVhckhIWnp1NGV5VFQ5RHZHVjlEaw?oc=5",
+   "domain": "pv-magazine.com",
+   "outlet": "pv magazine Global",
+   "published": "2026-12-12",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "agrivoltaics"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "6dd1eef09e47",
+   "title": "When the grid costs more: what Cemig's data shows, price signals, and study limitations.",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NTkx4WkhfQnJuaFRHT2w1SjhMcDFCa01yVjB1MzNteHFNWmtoMmJmbFFnTWNVaVg3WWgyMWRPVHVySkluaThpcWxqNzBlU183SS1mSUZIMGNONkdtNHZ2TGE2TmpfZmF4VlNwUi1RRlBsemF0TFZj?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-12-11",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [
+    "support_energy"
+   ],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "1d19a4ee34e3",
+   "title": "Ward 6 solar farm supporters tout economic coost at closed-door meeting as nearby residents push back",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNTkhhMVZIUjd5WWgyQVRFQl9DbXJjZTVIdUE5emxqeFJGMXhvRzlRdWJObU9zLTN1dTlpTExodDBDMGFUYy10NjE1TWVhOEprWnVGcTY5MEV3bHkwTFZaZ3NOejBkSS1OYzV4NzV2ZHBFMnhDNVU5UHZaZExJejR3aGdsNDctMUg1SFBLa0JrejlmWjZlMmF5ZTBkanJyNlJxaDRNcG9TaklyS1RqRF9MbVhkNkk5VDItTE5OVERKN3pEbmRmNXNuWGlJUzU2WTVYVGtKVjlNN3dqRFNpRVZfeFl2bnlvUHNLczctcnEtUTlKVlZlb1Yw?oc=5",
+   "domain": "newsbreak.com",
+   "outlet": "NewsBreak: Local News & Alerts",
+   "published": "2026-12-11",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_siting"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [
+    "Louisiana"
+   ],
+   "cues": [
+    "fairness"
+   ],
+   "score": 3,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "33ed11204264",
+   "title": "UK and Latin America launch new collaboration on solar energy, agriculture, and biodiversity",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbnFoZEpLZVRyOVBRaWFPUTVGdm1jVXFnREFwR1Zka05XVkNSUjhjQTFQV1ZFaTlaOXV4dTg4a1NiY3BrUFFHZ0lNaVFhZGxoUDZHLThoVjRNbWd3XzBPa1lmOUZ1QUtuVXpQZzNPb0hxSGNsZ1lEY3pubzdtQ3QyRFYtbzRtYl9mVk1fNFQ5TEFMdlRXbXBEMXFHR3VkSDRDWnNNTm9Mb0U5X2pRMm9WMkpEenZvbGxkZDhXRTZGVFdCbXNUUktMbVBpeVpzVkxwV3daSVYwQmg?oc=5",
+   "domain": "lancaster.ac.uk",
+   "outlet": "Lancaster University",
+   "published": "2026-12-11",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "agrivoltaics"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "c7bcdeda6615",
+   "title": "They moved to Grimes County for quiet. Then Musk’s $17B Terafab came to town.",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOT3BNM0x2aVJLaHRKblRZWFM0b1NMSXlJQTR5cWVDYm55bWQyaGNBbEJHS2ZoOUdZY1YwczZhSE15MTZWMzg2NHFGNllDYzF0WEwwU1NJQmlSOVZQQUNTVmh4cGM5WVFaZS1Tbko2aU5oRkxtbXhUNDRIenNpUmo0ajI5YXlGLVVJV3dVVDd0WkVuNmZuM1h6Nk9hUEJRM3ZUdTdaRm5XVnluSHBuNEE?oc=5",
+   "domain": "houstonchronicle.com",
+   "outlet": "Houston Chronicle",
+   "published": "2026-12-11",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_siting"
+   ],
+   "states": [],
+   "counties": [
+    "Grimes County"
+   ],
+   "via_states": [
+    "Texas"
+   ],
+   "cues": [],
+   "score": 1,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "0dd0b037c387",
+   "title": "The United States surpasses 300 GW of installed solar capacity.",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqTV9TMllEeEdrM1dRZk53ZXZOT2ZOcVIyR2dwQWs4M0dCNkZlV0pMRWhkaGJLcnVlY2d1ODJYOVZVS0kzbDIycm5aclFIaGlMUWVNMEpzcmFEVmJYVHEtUHNTd21vSmUydTBrNTM3M1Q?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-12-11",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "41e2f82a3845",
+   "title": "Senate committee approves bill that allows the use of rural credit to finance small solar power plants.",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9WelFjeEc3a2dXQm9rMU1sLTVrVHczNnh0bzFkTTVrY1ppRnF4RXdMTHMzZXlYbGo4QkZBTEQwd2J0VGZHOURIUERzYVMzYTlNRVowYkVvcEhUdEpRNUw2VVJERTJKT3RiY3NmUEFGWmE5LTdEQkhnSGx2QQ?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-12-11",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [
+    "rural_character"
+   ],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "8222df4c4f5a",
+   "title": "Randolph County denies moratorium on data centers",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTWxZb0ZEVWR3MlZBYTFaVnZlenYzQUZ6NS1kc0tYSVRXMDd1NERGakxCdUt2TzhpeWZCdENnN0FZdU5kbmtuNTNaR1JxMVE3ejR1LVc0XzZ3Sk5LaVVCcmNZSE80SDJyM2Izbm5DMDVSY3g4U0N1d0wyUDJITXFpUlV2TnPSAYoBQVVfeXFMTjc5WXRvd3ZBNy1iWHQtUXhUeWFaOUNsNE42dUE1UmdYLVNHRDF4Zi1rTkdOQjNSTWdZcE9WYjNfS3NCMDdzX3ExbnczWlM5ZVItcDZsa3JIRC0wUXExQnc5aHZEdi1ody1tR0hpMkE0dzQ1ckxmOWo5eld6WDVzZ2djUkxXZlIxRVd3?oc=5",
+   "domain": "kxeo.com",
+   "outlet": "KXEO",
+   "published": "2026-12-11",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_siting"
+   ],
+   "states": [],
+   "counties": [
+    "Randolph County"
+   ],
+   "via_states": [
+    "Missouri"
+   ],
+   "cues": [
+    "benefits_doubt"
+   ],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "947dc085e423",
+   "title": "Property owners aren’t buying solar farm promises",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaDBwck1HSGhDd0lUVDJ1dk15UXFmNFV6TVFLY1BRWUY1Vk1jZXRXeDlIUi10QmVWV3dSXzZwb3h3aUhmX2VDRS1uZTU1RkliZHJBNEROLVlOWEVXMWRsMmRxQXRYc1M1UF9MRVZKanA4RFM1UmFxRlBhZDd4Tlc2Q2d1NGU2MHdBRjlOcGdoWWJqMUxRaWt4aFRtdk9sRnV0OU1TX09tYzlGVXpMbDVKNVN3?oc=5",
+   "domain": "newsbreak.com",
+   "outlet": "NewsBreak: Local News & Alerts",
+   "published": "2026-12-11",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_siting"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [
+    "Louisiana",
+    "Texas"
+   ],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "3b48fd99e7a6",
+   "title": "Pocahontas County Farmer’s Solar Grazing Business Vies for State Award",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUHpxTkVBX092TWxHeURpUEpRaVJiRlZOcmNteEh1VmJ3aUwzWlQwSld3a1JQQ3M2djJzSmFfSHRTcnBxdVdqc25Sbl81dDl2S2FDbURzdk9sX2VJX0dxY0stTkxWbTVlMV9KQnRSSTVlalJnSXJ1cEdEZkFmYTBBeWEyTU9lMkpsVU55MElzc0RGd21jb1M3TG96TGszR3hSVEZXWA?oc=5",
+   "domain": "stormlakeradio.com",
+   "outlet": "Storm Lake Radio",
+   "published": "2026-12-11",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "agrivoltaics"
+   ],
+   "states": [],
+   "counties": [
+    "Pocahontas County"
+   ],
+   "via_states": [],
+   "cues": [],
+   "score": 3,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "f9c665075cd5",
+   "title": "Petition update · Good Work: Committee Backs the Pause, Council Votes Monday",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQTlhdmUzMXRLNlBYejJCTzVPc0lCV29IVlJjN20tb3U2NDBIRFV2ZFJvbmFZMGVtWFF0eFdMQm1xR3plSERSTDNrbzJVNUdPY0VSb282aXNkVjBVX2dEalF4QWYzbVlXYloxNERpUnhkTnFDZmxGREFEa2JubmVJZk1XYmhJcFBGUi1GcDhtRVRHSlFrYUtJLWhlY2FlX212eHBMQ2MwQ2hkeWpIRHZYSVFidU8?oc=5",
+   "domain": "change.org",
+   "outlet": "Change.org",
+   "published": "2026-12-11",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_siting"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [],
+   "score": 1,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "1fdb955dd484",
+   "title": "Nebraska hires Colorado State’s Pryce Tracy as offensive coordinator",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPT1k4eC1jY0hEVjdHbkdSVjJHNlNROHNOT2RwYW9PbEJKVWZON055aElISG9pVW8xXzhWSlQ4UTRjVW0xLTJlQjR1UFZTZ2RPNEZaS2kxVzZCZjdQWllmVDdVZXQ3ekxsYWY3Zm9IeWdTWEhMdWZEaFBoVHpWNjMtZmtZSnRCVVU3U2ZhanpjYVk0dnNGb18zRGY1WGZLZ0Z5cUdzbWEyWXFWZEdEeTNUWklDOG5vY280TXZlb3VOT3JWQQ?oc=5",
+   "domain": "durangoherald.com",
+   "outlet": "Durango Herald",
+   "published": "2026-12-11",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_siting"
+   ],
+   "states": [
+    "Colorado"
+   ],
+   "counties": [],
+   "via_states": [
+    "Colorado"
+   ],
+   "cues": [],
+   "score": 1,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "a1561d66732c",
+   "title": "Montezuma County planning commission recommends Valley Range utility solar, battery project in 3-1 vote",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYW9PQjdwbm9lWDdGbDk4UHdueDFwOEUxMV9jMllOelR4UHg1azk0eVh6MVdKZ1BwUXNtQ3g4c25jMF9XUk80OWwwWmlkZEMxbFJwWmlrMzBRQU1QaEFkQjA3WTVVQ2JVeGU2RW44QTFkSm5mNEVKRmdIZFItUVB1YlNKU3c5dWNZQ2E4aFB3MDQ0SWdfR0tzVUpmUk1ZMjZqZzdqSWNRRFMyTUxwNEpYMEdraTNtY0JJQUdQcHZCbmxMOVUyMnBCZXpucjJySU1mdmppUmZJZw?oc=5",
+   "domain": "the-journal.com",
+   "outlet": "The Journal",
+   "published": "2026-12-11",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_siting"
+   ],
+   "states": [],
+   "counties": [
+    "Montezuma County"
+   ],
+   "via_states": [
+    "Colorado"
+   ],
+   "cues": [],
+   "score": 1,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "098dac01a934",
+   "title": "Midwestern Row-Crop Agrivoltaics Faces Yield and Cost Trade-offs",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVzZBbS04bE1DSGxrWnc2N3FITXVFSWx4dHJWakU5bWhEMWdZRk1FcDZTeGpscWJ5MmtxZG03LTloS2hkR1JTbTdBZDdraTB5djFBMlQzSHd2ZF9ES1J4am9PeGFFeWthamVHazVhUzdydE4wRWM2UGN0enNDQTFiZHk5c1pJUS1iUmpQdEpHRmQ3VWc?oc=5",
+   "domain": "bioengineer.org",
+   "outlet": "Bioengineer.org",
+   "published": "2026-12-11",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "agrivoltaics"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "cd90f80def01",
+   "title": "Masdar signs 400 MW Murum floating solar agreement in Malaysia",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdzJkM1FyazR0WTlDb2ZscndGYy1nSlVSaVlXYVF5b25zdVI0UkQyelRYZEV6Q0lOWkg4WVRNVWNwNkdubEc2QV9NcDdTZ3hJS3BySGhaWkVzY1pTSGU2aF9pVWxtRDlHX20wN0UycEFPTUttNmZOb1pTZXpHcGoyMjJQQ0o3Zm5EOGpmd0xjVE1nT2ltTVAydGEtYW15Q1RoQzF2R0E5R1huVVltUzFVblRJVUNKSXp3OVRJ?oc=5",
+   "domain": "solarbytes.info",
+   "outlet": "Solarbytes",
+   "published": "2026-12-11",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [
+    "concessions"
+   ],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "ec064dbfd9cd",
+   "title": "Masdar secures PPA for a 400 MW floating solar project in Sarawak, Malaysia",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdERFVGw2NzM5V2sxNVJCRFFobmxlMVFqWFpiWVJrR1BXZHNDQmdXWlhvZXRiR2R4MGpqOUJZRVFoWllwRU5HaW5HaVhORTV6WkpFOWdRb2VKWGRkOTdpb3NXdUZfX25zYkFOMzU5NnpFZW05T3JxNk5mR0swMk1xWXpwandhRy1QZzhNZHZ5OWVwSXk1ZGMxNXFRcVVGSkttN09vV0FwOW9EejJMODBGS3dpVS1VeFQxU1FNTjBfOWtHTjRB?oc=5",
+   "domain": "enerdata.net",
+   "outlet": "Enerdata",
+   "published": "2026-12-11",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "ee70b8feeb98",
+   "title": "Masdar secures PPA for 400MW Murum floating solar plant in Sarawak",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBISm5XRlNYampqU1ZiUzc0V3V0MG9IWHZobXMyMER2QlZhOWdpbEJIMUVxU3RNd2RWc3hVUUpqcU5ueFQ3TGMxSHVxLTVyblFaNDN1YnZTVU5pRkdqeGk4Tm9LTl8yZVNCNHFrdG1KUnpfU2dTOGdIaw?oc=5",
+   "domain": "utilities-me.com",
+   "outlet": "Utilities Middle East",
+   "published": "2026-12-11",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "fb9c9b1e3393",
+   "title": "Masdar secures 400MW Malaysian floating solar deal at Murum hydropower project",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcUhLLWZVY1psOEQzdGhKam0xRVlxdzc5bnNzX3dMeERTY0NnMG5KUk9sVm1JWWJPN2hEb1VVd2RlOGVtNEpaNGJTSGpGLWpkMGdVTXJDZkpsOFQwQVdZX0ptWDgtUWxucVJVTVJzNXMzWTQ4SC1BdXRVbUQtZnZpa0xtWmxKNlBWaGJ5cW9jSjY2X0VIcXdBdE5KT1VoR1Z3c1pRbzBLcXVvdGkxUjBWeWU1bURLTmc2ejNF?oc=5",
+   "domain": "waterpowermagazine.com",
+   "outlet": "International Water Power",
+   "published": "2026-12-11",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "3a44a017a73c",
+   "title": "Masdar inks 400 MW floating solar PPA in Malaysia",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVi1xSUs5djY3SlFVWFMxRzNHR3hyc2poVjdHVW9ndEZ0eGdObFRLcVFaWURELTFVSHpYTEl4YU1nYmVRVVBWa193eHpodElnWDl3bXJHaExORE00SndSaVR6a09DYzY3aTFJTWQxamlYcENNT1N1TXVBLTV6SFdzNnh6cDBzNjBickU5R01FWlItTFk?oc=5",
+   "domain": "renewablewatch.in",
+   "outlet": "Renewable Watch",
+   "published": "2026-12-11",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "31f049fb85f4",
+   "title": "Masdar Signs PPA For 400 MW Floating Solar Project In Malaysia",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQjhKenFpUC1oRl91WVprcUxHQXJIS241b211Uk54bUFKWE95Mzk2cEdyVFNQYUhobXc4cnktRnpLVDdiSUlHNEh6cG9nLUpjM3puUVk3VDk1S3FxMGJEMVJEeW9aWEhTSUdvYjVGTkRpV01vYkROcmdqVDlMaGU4RVQtcEh4UmtzeVJMMnNBdWV2OG8?oc=5",
+   "domain": "taiyangnews.info",
+   "outlet": "TaiyangNews",
+   "published": "2026-12-11",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "380546691216",
+   "title": "Masdar Signs 400 MW Floating Solar Power Deal in Malaysia",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOHd3azl1X3Vyb3A3ZWktSWlOMzljT05YV2hWdkh1dlRSN25XSkxwSHNTS2tvWXhFQlJpbC0tNDNrV2ZTUmotQWdHSlc3dXJjSHlaNmgxRGRwcTBRdmY1Z3BwT2xPLWFIaC16dnhNRUM5cExkLXlaVUUtdDBWVVZ4QWdGQVNwdkZmdGh3?oc=5",
+   "domain": "energynews.pro",
+   "outlet": "energynews.pro",
+   "published": "2026-12-11",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "696f4bc74651",
+   "title": "Louisiana's first community solar farm aims to bring savings to hundreds of households",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcjdTR1ZzWmdsV0tuUEdWZWhiOEFselNyS1lfS2t4bzVCdGVBOVhpaUlMV21na3N5U1BIbzUzXzA2QUk2Q2pZMFNtMEQ0UHA5OUVMMmFaNEo5clZuSFRLbmVLcjdQQzZ2TnhYZExxcDJPVDNzdmViWVh6cVlESDdhY3R4ZkxOTV9RVWZRajRyMXU5RjhDZkU0VFAyUHlMcllnb0JFT1FNUWRiMVlGekpyS1hVQTdFNUhkLUc4dW04bUM2MGROWEJuTWdpZVk2Z0tMWVBzN0Y3REJhOENf?oc=5",
+   "domain": "wwltv.com",
+   "outlet": "wwltv.com",
+   "published": "2026-12-11",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_siting"
+   ],
+   "states": [
+    "Louisiana"
+   ],
+   "counties": [],
+   "via_states": [
+    "Louisiana"
+   ],
+   "cues": [],
+   "score": 3,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "9139338a9ede",
+   "title": "JSLLC",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOX015YzJYU3lNenlaYkVMMnYtQ1NBUTlyZ1Z3dkpVVm90RF9QY2R1d2k3a2NXTmJpWHlmM1BLZzRBOVpUTXQ0b3FHU2pDOHJmTkZEeUVjbmJYVjg?oc=5",
+   "domain": "rapidesparishjournal.com",
+   "outlet": "Rapides Parish Journal",
+   "published": "2026-12-11",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_siting"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [
+    "Louisiana"
+   ],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "4087ee4327c5",
+   "title": "El Niño could affect hydroelectric generation and put pressure on energy security in Latin America.",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYmhVdThaUVJ0NEZ1TmEtMlZfZ0tHZ2JQRHI3b1FTZUQxVXNUY3dDVWcxbmhDWE9udDYwNFJydl9HdUpCOGd4aE15T0s3cGlTenFFd1VRM0lGZzB4emhBYzhIUldXX0FmTEhWblQ2NW4tUXllZHZFSUJXTEVCa21WLVFYanQ0NFdj?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-12-11",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "e9b010376890",
+   "title": "Editorial: Learning pods are increasing in state",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMUxuOEd2SzV5ZVVhUncycGRSZTlVQmhWdElDV0dxSXh4c19pemVPcmo0V3RpX1RlSkJldTdONlFNbG1iWDVlSVhoVXFfSDhYVHB3M1NiX2NBS2xfZEZqV2dYMjJLS0J2VjZQdUZZWWNKaU1WdktHTkNvS0FIZXlNNEZSZFZzeFhwUkp3dlFjelQzOS02ZFBXSGVsR25RMTAzZkc4SmJ3STNNMEFIU1FnWERlXy1GX2lGTHB4ejJoUExpRVhuQUI0NC16TzBWSjA4eXBzYzNzVDJ6SkRDOFRFag?oc=5",
+   "domain": "americanpress.com",
+   "outlet": "American Press",
+   "published": "2026-12-11",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_siting"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [
+    "Louisiana"
+   ],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "8a2002b05443",
+   "title": "Chapter 100 bonds and solar development: Understanding the local financial impact",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcFkwUEZWSGlmU3dhS3NBWUM3TmxwcGlGWXdKaUJfRmFFTDFzWWVfaGNNcUtRYmtzdEZKbktZNnFJN0M3dEtVZGhrZ21kS3pjU2hYemRkQjRXZGVaQm5ockZaOGNIUjFuZWMtU2ZWcktOekpUUGZPOU9TMGJpMkFLN3JqX284M0ZzRi1aS0hKdkF2N3pXYm56Q2Y5NE4wdi1lQWFvTUhmdTJVMm1xN2swY1FVRDFYZ3VGZXctUUFYSWtWOUxn?oc=5",
+   "domain": "dexterstatesman.com",
+   "outlet": "Dexter Statesman",
+   "published": "2026-12-11",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_siting"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [
+    "Missouri"
+   ],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "a35f85491ccd",
+   "title": "BIG PIVOTS: Cows, Grass, and Renewable Energy",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTVJJeUx0Wm13aDZhTUhoNU9KNlZXWmpGZUN4X1Z4aWFhbVZNeklmZWQyLVNJOXlDbGJXdWlOR1p5TmZrZUhFMUZQNWpsMDV0d1o5QjZEV0FuV0RaSEtVMUhPVU1jSXBKVS1jRE1fUmRybXZvc2F4VGZwVXRnMHNVYnJNaEpmUGFtT0E?oc=5",
+   "domain": "pagosadailypost.com",
+   "outlet": "Pagosa Daily Post",
+   "published": "2026-12-11",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "agrivoltaics"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "c75e78f9a9f4",
+   "title": "After postponement, ANEEL Voting on the Fixed-Time Tariff resumes this Friday (11)",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbk9aSGxESTQwNXBHOG5UeFlaczIzUUxOdHdReVVFT2duSkctaHppZ1dleXpfZ2ViUlRFT2llbUFodlVFY1RGRWhmLU1SdU9lczJlMlpuaklXR1VrdnNNVVM5b2dNYmxQRGlKanhLQlFXS0R6Rmd0UWN2bXRkdWdSVVd4UkZqNXYwanNXU0NXZUJVdGx4UExCaTJUREg5QVJTaHJQT1RiblZ1Z2JDRlZDblFZbWh5dHBIeHdZ?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-12-11",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "9dd8da29aa0c",
+   "title": "ANEEL approves Timely Rate with flexibility for Distributed Generation I until 2045",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQN2tnQ1hPVWpnVFA0T05Hai1aV2tyZmx2TnBjemVoYndNXzRRc09oMUNLN2VHYnRETzQzUEdWMkhBUmx4UUQzTTNxcDFQVWs4b0twTHFBTEJ0aHJ4U1pWVDFOdkU2ZXVEU001OUYxa3UxSnRhbDBlNmkzbVoyTG1rMXR4Z2lDemVRZVN6RFBPM3FYdDRtc3IxZlVGc0xsYlhlMVZCWEdmak1tNTdTRnBsNXdUaUpPSG5pNWg0LUhYaGpvNDhCak93M2dra0Y5aS1fekUzNk1fS2piS1oxbXhDQXJXSnYxb1lQcC1kdzJHdnNPX25wcWhKZnd6V1A0b3lGanVN?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-12-11",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "9a4865dd8713",
+   "title": "Zambia explores 300 MW floating solar project on Lake Kariba as hydropower output faces constraints",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPX3JQaW5tNHVyd25vVkl0cl9ZUGFwb2FZd0NvRE96azVmcDNGc0xVdUplQUQ1Vld0T1M1T0t0bVFRcjIzaDA1eVY1UUgxMnBHY0V4ZFhIWS1tQ1FmazZvRWNRemQwQ2NwZU1LcDNaRjBkMGFHZDB1ODAzY2xVN245blZidHdvV25RWTFQWmkwQjgtLWhFWE1Hd01TYWp3VDNveFlXRWI0emlLbzV0Q2RlbGdfRGhGa1VtSGxEM2xCQ1Y3ajUwUGtQRkxFZnJRUGNJd1hwMUc0RQ?oc=5",
+   "domain": "africasustainabilitymatters.com",
+   "outlet": "Africa Sustainability Matters",
+   "published": "2026-12-10",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "3312024cc209",
+   "title": "Zambia Seeks Partner for Floating Solar on Lake Kariba as Hydropower Drops",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVE9peTNUOHI1NWt2VVh4eEMzUGJXdGhJVjFrZjNyNDVjTFpGMk5TZmlwUkltOVZYckRKRERyejhRRE5zYnZXeDc5MGtuMHM5T2hNVk1JWjR5R2NPcjhQS2pIUDRoYXA4OTRCVXBrVTBrUHNfWGtlSFRMWkt4blkxVWpiRXBBTGIwNk5SeHJxaWpoVTE0MFp1RTBVTmdndHgzNHc?oc=5",
+   "domain": "energynews.pro",
+   "outlet": "energynews.pro",
+   "published": "2026-12-10",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "fe359ae04396",
+   "title": "Utility Commission to Take Up Amazon’s Bid to Draw Power Straight from Comanche Peak",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVTNQVVpZZDBCXzd6TFlSVEZtZExuR001T1ZKVkY2ZVktcXdncERkaFJhTnFtYVRSVXVJYUNhR21JMDBIOVpzUHBfWUx4eFVMZElNbEk5NXJoNUYyQ0FEcVJlMktBYW5EdjlWTFdDek5CWXdaTnBQRnJDc1B6M3NDaEVOT00yZHByb05jOW0tR1ZJM082N3hyYl9LWTNXRXU1M0FlUDZsQzVNUQ?oc=5",
+   "domain": "thetexasdispatch.com",
+   "outlet": "The Texas Dispatch",
+   "published": "2026-12-10",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_siting"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [
+    "Texas"
+   ],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "57a284a8dc1e",
+   "title": "UEGCL invites owner’s engineer bids for 10 MWp floating solar",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeEc5UWMxMGFzelR4Sm80ajEyUzBKdUQtcGpjaEZ1YkRCX2I5Vy1JZklTd0R3VlhLSGJiQ0lZUnFmVmp3WVh1N0ppTE5CdXB5M1ZyRWtYaEY5bjdrYTlkYW45LUJCS0ZXSTdHNTVMaW5hTWkzMmRyZlVkR3Mydy0tY0hSaDNiMUZ0WXpWdGQzQTRQZVh1ZWE2Tmt4R0d1VUhpclAtNDlwenZhWTVCczE1aTdkWWJ4WW1FcXQtR1Zaaw?oc=5",
+   "domain": "solarbytes.info",
+   "outlet": "Solarbytes",
+   "published": "2026-12-10",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "2b01ed1e467a",
+   "title": "Rural water official stands to reap millions as board weighs data center request",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT25TUlkzQU43WWFpNkY2eUsyaTAtamhyZXczYkV1RFhhS2lEZS0wRGctcWJGUThpVU4yLVZlSWkyczhLYk1YN08xUXYtUFNzTmpOQms1OEV2ZG1iQWx5RGl3ZlFnMU9mNkMwY2RZdTh3UlJlOEdSbXBFallzQlJyd0RlX2hCbWxIbnBwbDNqYlpKZ0xDX2lHdzZIUjVXTlZUZnpscDVjVzhyQkJQVkFZZ2hXSS13Rk9GUmtSaWlR?oc=5",
+   "domain": "texastribune.org",
+   "outlet": "The Texas Tribune",
+   "published": "2026-12-10",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_siting"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [
+    "Texas"
+   ],
+   "cues": [
+    "rural_character",
+    "benefits_doubt"
+   ],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "6895ef285fc2",
+   "title": "Ronma Solar offers points and the chance to win trips to China in partnership with... Canal Solar",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMFZwa1lUeVlCOHVvUWVJamF3Vy04OVNaYi1XbmFyMU9qbElyN3J5dDlXMVB1X2hheWl1N3JDbFZtNFVGUF9KQXZvRnlHZFhCSXEzWGdtX3F4bmliZzVLTmVQaTlXZklfYU1BV3AyT1ItS0ZPVFhXVEFzbll3VWlnc1o1ckxEQzEyalRTcXA4a1M4QQ?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-12-10",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "fb717b1bda09",
+   "title": "Murum Floating Solar Project in Malaysia Secures 400MW PPA",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZC00WTRCMlFUeTBwREJURjA2ZWFRUERDSXBuTm0wbTNDSFA0QWUxUmxOdHQ0ajEwekxjd2RRQU13dGlUNGVLajVwSzVTcUJYUVZqTHI2UXdldk5qelpndkxMSHczVk43WDR2NzVVRUJuc25TS25OQ0xLQzVJay04QjJweGpkbFFGVTVzdHZZWjdxY2F4NzNiRk82UFg?oc=5",
+   "domain": "constructionreviewonline.com",
+   "outlet": "Construction Review",
+   "published": "2026-12-10",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "c5c3ed3882b7",
+   "title": "Masdar will build its biggest floating solar plant yet on a Malaysian hydro reservoir",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZnBZdG5acy05V2NkNXhOMlRkUml5aEd1M3Z1QXdFdmUyZHJlb1NDVWI5Z01PcVUwNFJVNEZZVHFoLUJNUGdRZ0tOUVNDc0tMcHhjMFpneDJheHNFVjl1UTJBaFQxSGlFaUFZMk9VcGJ2ZzVNOGFSdkRyWXJkMUh0dlZ5ZzV6MjJBVUhmdnBPT1QwTWNETTZBTzNQeFVhd0FHOTdQLWlPVmVFcTMtY2M5M3ROYWRlNW5WT0tOMlI1U2s1aGJh?oc=5",
+   "domain": "enterpriseam.com",
+   "outlet": "EnterpriseAM",
+   "published": "2026-12-10",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "e192b9315e8e",
+   "title": "Masdar signs PPA for 400-MW floating solar plant in Malaysia",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQkZnUGpfbV80aHROUm1SSTBCeDcwVmN6T3NtOWxsMlhna3EyY2N6c2FWb1NWZ1I0SVEyb3VUVmdOLUtYRmdFLUJQbEN1RE9qckhvWDFISTdLcm1EbGhfODhHUlF1M3EycWZCWlNqZXFzajRzXzU2NlpvUm5PdnhVNVVjeS10YUpRbnEzRXFvTVVLRzYyMmtVdE8xYjFJZVZLTUE?oc=5",
+   "domain": "renewablesnow.com",
+   "outlet": "Renewables Now",
+   "published": "2026-12-10",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "4b07a0e5c5ff",
+   "title": "Masdar inks PPA for 400 MW floating PV project in Malaysia",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeWdwZmE0cXN5LTVfZV9rWkN1VnJSVVJtVXpuemtWeFJEYWhYSVFuTG9OMlFtS0QxWkViTkFVTGF0RnlFdXVka1FpeHBxY2QybG5qWWZmRzA2UTFUTnBKcmhjQzVHTDRZUVozMkJpbUpJSGhBeHRkb0NTbmY1cmN0QkdqSVBia1o2dWh4TDVoZWhwY3hFb0RScG56dFY0c1E?oc=5",
+   "domain": "pv-magazine.com",
+   "outlet": "pv magazine Global",
+   "published": "2026-12-10",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "96d3c0292477",
+   "title": "Masdar Secures PPA For 400 MW Floating Solar Project In Malaysia",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSTFRNVRBWV8tZG44ZE4tYk9BaXl4UmRwWmFTTGJTU2JTZUdFWlNxY3NiU1JCdlI4N0R4Rm9NSlBvSndUdEQ3VlQ5b2J5Z1F0ODkxZnFRU3N4eXNZUlhFLTd2Q0lhNExydTIxWkpmMTlYdHdHdlVwYkdXdV91ZTg2bEJFS3ltaklRczBrSUJRdkY2aHJxMUJKVENZd2Y3WGpNc0lV?oc=5",
+   "domain": "solarquarter.com",
+   "outlet": "SolarQuarter",
+   "published": "2026-12-10",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "815e06d1cc29",
+   "title": "Malaysia.. \"Masdar\" develops 400 MW floating solar power plant",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZmR4VFdERnJvLVIxYTBLRWN4REJWZEs2NnAzYjhZMEk5bFNTZEExcnY0Vml1VjRDY3d2WFVUVFZGWGZKT0JvUU52RE11eXlKcUhvc1lWSnZ1ZmF6LVR3MmN5N1J4cXNwc05QeU5YTFo4VG1xeV9oakZTZ1RtcHIzTVotSFFBMURsdllwUUpMZDYxRWhCOWFQenF0d1RrOEtlZ2w3cmhodVZUNGhLTU9ad2dMUjFwNkhUYmxZdmp2VjRFUExqOFE?oc=5",
+   "domain": "voiceofemirates.com",
+   "outlet": "صوت الإمارات",
+   "published": "2026-12-10",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "48d45e81473a",
+   "title": "MME renews Enel Rio's concession contract for another 30 years.",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SM2llNDBQNy04QnRWMUpRaUJ3X2ljUFltUVlqSnB6UHFBeUVhODV4MFRPUm4tQ2FwZmN5T0pGZ1UzS18yS3R2eFpaLUNidVdCSmRvWFN1YmtTR1ctbnE5SEpILXJfRFczeHc?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-12-10",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "c99a1ff0bf82",
+   "title": "Expansion of data centers could increase energy demand in Brazil 15 times by 2030.",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTURCUzJEaGItTzJjM0MybjM5Vmd6aFBhTTluV1hrU1RYYm5VVTU2dWJDbGhubjM4NFM1VHJOTlRMbThoa1JGUWtYY3BUOHk3MDhTVXJIQlV5TWxDOW42ZldHaEdGc3lndUlUelhGXzdNcnZva3Y5dTJjdGlNaTBlRzNKLVltRDg3R0t5X1hB?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-12-10",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [
+    "benefits_doubt"
+   ],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "9cbaa3c08b93",
+   "title": "ECR: fighting the wrong account and making lemonade out of lemons",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ya2Uyb1B6OEV1WTFiTzJXZUNSdlpKTGtoLUtBZ01qNGFYZjVDSGNjRHRoUUJTSzctNUlPY2VJMVVYaXNvNV9uTzF3Vkx1b0xWLXdUVVJPTTF0Sk9QWk92WUozN2FNaFMtVFE?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-12-10",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "f692c2f5430e",
+   "title": "Due to El Niño warnings, the government decides to bring forward contracts for thermal power plants to 2027.",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4yZHpIU2Qwak9NeDBhWGM4WjFOYWlFQU1WOTVsczBKVEliY29Lb1VKWUtTTkpsUlZ6REl1SnBOdlFKcnNEa0h1dlZ0amRweVE0NnI5TUw4VFhudzNyTGdOU3pWVkRlNnlvMGhpdWdPNVdyWDFONVlhY2VpWQ?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-12-10",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "6a84f8caf737",
+   "title": "Could ECR affect distributed generation (DG) plants?",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHWXlqQmlpV2IwZFdrc25GSGRGOEZJTUZsbkk5a21HZVZVMVFDQ05MVDRpMnUzWXl2cWJaa3dNM053U3Zfcy1hLWRZZE5QeHdMUlo0MUc0VE1OdEM3bHhSNUVjOWw?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-12-10",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "7504de213083",
+   "title": "Brazil forecasts 7,2 GW in batteries and a 41 GW increase in distributed solar generation by 2036.",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE13WTUtM29Ic1JGVk5fTEcyR2JycmZZT1VyVE14LUxRZTFLSEpWbXhUYV9TeW1xanIxNmc0elZXeHViVkRCXzF4bUV3TGUtQnduQm50UzJHM1NuQjhuX0JqVUkyR1preWQ4enYtLUJxQ1QybllRR1hPRHpIUQ?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-12-10",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "a29066c2c1f8",
+   "title": "Axia halts work on transmission lines after accident that killed 6.",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOWp5b0ZIb0hJVzVZWUFrdHRWM0JsX05kU3Z0RnF3d1c1WUtJQ1FJSUdQcDdfdnlNNUF1VHlXUlhQMkltUHlScEJ4NU5GTmdmVTJudXRlU25zREg3Skh0QkFqemJHdnVVV1MxbEE0cjBSeGNJSHd5emFNVkFQWFlJUmN4aUNTeTE5bDhjYlFYWDNxTVFF?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-12-10",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "36467f4d8da7",
+   "title": "Ameren seeks approval for solar project in Lincoln County",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcUZ0VTlhSkw0SktZdW90dEVzWU9mSkQ0Qm54aHBiRGwwRGhWNFNGNlhMZVVPTzhXTXJudDJyRTMwSVhFenphd2cta1pDRGRJR0wxTTFRV0w3U1ZkRTQtS0lNWTRNM2JwUU52X2k1SjE5Ykx2MEdMN1RoaFJVNEVvejNJWFI1ZkZramV5X2JBSVIwNGQ2YWkwTUY2WmRjMlhDYUs3SFI5ZTVtR0ZBZGxKTTFxVFl1ekIy?oc=5",
+   "domain": "lincolncountyjournal.com",
+   "outlet": "Lincoln County Journal",
+   "published": "2026-12-10",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_siting"
+   ],
+   "states": [],
+   "counties": [
+    "Lincoln County"
+   ],
+   "via_states": [
+    "Missouri"
+   ],
+   "cues": [],
+   "score": 3,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "4ddc20a2108c",
+   "title": "2027 is expected to be the hottest year on record globally.",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFYXhPZWJpU3BUMTR0QjV3R3RhNVJ4NnU3bTdnSmFxT0szNV8yMUVKbTBEenpFUkFOS1Jrc0I4LV9lRnNCYk90UTNSLWZYU08zR3VBTGFUUE1LUkgwODYyY0pGYy1BR3ZBVEdSYlk2MjQ?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-12-10",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "6f916a796e7f",
+   "title": "Zambia seeks developer for 300 MW floating solar project",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTnUzNEd4eEZMdlVSVnhOWFp2X2k4Yzhxc1ZVWFB0aUhGOTlhSFd3TVVmdlA4dTRkbldoUXU5RmFNWG9CTjJXRGRaalJTME9oUlB0RWt6TXdSMnlpVlBCcmJjMnJRam44dDhxdUd6NHRSVEZDOFBpaU5mN3J4b2wxbF81STlqZ3l2UEZDVGVfZmdteEdQaUYwS0hndFc?oc=5",
+   "domain": "renewablewatch.in",
+   "outlet": "Renewable Watch",
+   "published": "2026-12-09",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "246a924dff3e",
+   "title": "Uninterruptible power supplies (UPS) and generators: the solution that didn't prevent... ANEEL of being in the dark",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQd3FWMGk5YjZfbldndC1KV1J4S0JaNVFtTVJUNWdQeWFhT2EtRFZaZjI3YkZ1TnN2UkZXaHFNTGZMNlBiX1hTejhsUkxQUFdyMWVBaWphVlZ0akN1RlFpYUZRNFI1ZU04VUoxa1RITU9VZjlwWG9adnRGeVh3ZldOdi02cTJPM2lqUmhjY0tuZXRPX2ZVMVE4TzBBY3IzMU1LZHZEb2htRF8?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-12-09",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "734d660091d8",
+   "title": "São Paulo updates fire safety standards for solar power plants.",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQjJUZVhJM3lUVXRDZ0JPSG9pUmpVQmVUN21NNHlURFpDMUx2TzJ3aGk1VHBGUXhNUTFMdGVESDkwUFFvandMTGxXa1lXaVJDVExlQUN5MVQtSTlKQmRNOHlrNFZ4aEZwTnFXM2l1Sy1wSWhZdlE1ay1PcjNYS1BERzJuNnZsakRnSHBWcHl5aDNpY0E?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-12-09",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "63f641f742a7",
+   "title": "Study finds agrivoltaics could add 33 TW to global solar capacity, using just 1 pct of world’s farmland",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTV9XbzlTdEppV0syNGFhTXNZUmlZRHhGSVc2NmlENS0tWk5ROWhIeU9aUDhrWGJtdUphdFpub3JwSUpDejR5elhIZU9iZDUyZjJOWTFsOXE5RmlXUlQ0WkhRVFBJdTdtdW5tRXBXNFYxWnVOWVg1cVFuU2EyLWhjQ2F4b3d2WlRvemtLU3JTQS1oSFBIZVNnczYzTk5hYWNmd3lEelU1a3NMMnNCRkZzbjVaamh2TW9UcVc4SEdDSUpsWTl2aUVIY2VB0gHPAUFVX3lxTE1hQkZnSUJlbVJiLWxhbDFLb3l5Q0R6TVdwYmF1V29xLVc3NEhheEhPWms2T1FkUFlyMHE2VDdYQkxVWDFMdXphSzl5SWFCWXFTbF9wSFRhbHFsRW1NTWxqcVZ5V1hVTU5zSHU3blJuMl9VNDZibEhIU3hONGVOeTdtWFlXU2NoM1RCRFJ4VlpqY0stNXBSdzFTM0swaDc5VmY1RWk2Nm9RWXpUc0ZsenRfX2owV0p3Q29RTk9zOFpic3JHSEo5b0xxUlhSQzBITQ?oc=5",
+   "domain": "reneweconomy.com.au",
+   "outlet": "Renew Economy",
+   "published": "2026-12-09",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "agrivoltaics"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [
+    "farmland_loss"
+   ],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "b129e77fb8a2",
+   "title": "Montezuma County to Hear Public Comment on Valley Range Solar and Battery Project Thursday",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdlRZRkowTzB1QXBOS1o2RkZ4N25saXJQRU1TSW9yZ1lMYlQ4ZXdwWWlzSlNlQU9pSWptelktT2paa196TWwwUVdici1uRm81YTFndFBMWUpOMHd3NnIteDhxS1NzNUJVV0ZNdGpoZEN1LVNvcnhYcUpheGIxdG9JVzZCZ3NteTR0QkloN1B1My00SXNtdWlCTDEyU1RFQXUxT1k3dkNhRlNfTXY4aTA5YkNIRHpCUzZBd1BkcVRNOUwwVHhhYzlLQVgzaXJzUUpzOGVoWjYzUWxxd3oxcV9kUFVqVkJBQQ?oc=5",
+   "domain": "ksjd.org",
+   "outlet": "KSJD",
+   "published": "2026-12-09",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_siting"
+   ],
+   "states": [],
+   "counties": [
+    "Montezuma County"
+   ],
+   "via_states": [
+    "Colorado"
+   ],
+   "cues": [],
+   "score": 1,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "52919348cd5d",
+   "title": "Indian River County weighs $17.5 million deal to stop FPL solar farm",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZSHdFZkRpczI1UGZHVVRNTGlRcFJXQnZPWlp6V2tpSFZ0VDNqWjBJN3ByRWx4VFo1ZXFBZjdkTFB2bFRkalBaREprY0tMbG9KX21XaWhTY08taWVTd25pYy1uR004clJfQ0ozRlNLaU5nZnQwN0pkNnl6VjUxQQ?oc=5",
+   "domain": "aol.com",
+   "outlet": "AOL.com",
+   "published": "2026-12-09",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_siting"
+   ],
+   "states": [],
+   "counties": [
+    "Indian River County"
+   ],
+   "via_states": [
+    "Texas"
+   ],
+   "cues": [],
+   "score": 3,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "0fd7aa767258",
+   "title": "Did you know that Brazil and China have an alliance with 38 institutions to develop solutions for the electricity sector?",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObmQ3RWh4OHBOLXlPVGxZdmpnNDVhU0hSb0dNOERWT1NYTkNnLWNKRGRhckdSZ2NCdm1WOFlIUmZ4QV9JZEF6NmRCUzhJTnlyTlhuV0pIdkFGN1U5WE8ySUphd21ZSEY2RmZlRTctZ2E0bGdfZ181UkxJckVmUlU1aGtKczM5eFJBNVdv?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-12-09",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "2829653acd88",
+   "title": "Cut-off, mutuality and EGD: what do CPs 42, 43 and 44 change, in the calculation, for power plants and distributed generation portfolios?",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8tdVBGYU16Y2w1ckY2MC0ybVRERFdHYmFPSWRKb1E1QVVJVnh2VFFOanV1eXNUOW5wQzZKejlKSU1kMkVidENMMXpRVW1EWVVwc19YSjQ5YVFCTVVXVlpUVG5YNkdWZHBlbnJsVWVKUUZRRjQzMF94N0pEcw?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-12-09",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "3308c8cd6da5",
+   "title": "Competition to enter the battery market helps explain high discounts.",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOajJlWC1GOU5xREliMnhnUEE1Qi1qVEN3M2ZsUWIxdHpLazROZkhEYWV2UDhqNWluSHBfcURsRDdFbXdYUTVQdzFTZHZBUklpNl9FbmhTRXpTZ3doQm83UDRlZ2NQUnlieFZ4S1ZNN3F0ZHk2dHdSV3FZTDlYcTl0WElncHRQaDBJM282SEVmZ2VUOG5LTEpzNW9XcV9uUQ?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-12-09",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "fbafba747ec3",
+   "title": "Cloud County Commission discuss township clerk tiebreakers",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRWxhNzJDbEZBZkpMVHBFNHZ6UjlLRkFVREFQQ1FSYW9OeWU3ODluRHJtMVFzSHk1dFZJcmVVN3Q2VDZCZi1weDFpZ3o2dExwV1ZwempvMDVUbXhoX2NJMlo1ZmpBYV9RcWlSZE41QmhWZGZ1WExmWFZqTW5GYUpwaVBnd0JxNkRVOERHeTVmaUwtcHpWVGtVeFNHMFlNX1JPdUlN?oc=5",
+   "domain": "bladeempire.com",
+   "outlet": "Concordia Blade Empire",
+   "published": "2026-12-09",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_siting"
+   ],
+   "states": [],
+   "counties": [
+    "Cloud County"
+   ],
+   "via_states": [
+    "Kansas"
+   ],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "fdec34b0f75d",
+   "title": "COFIDES lends €3.04M to agrivoltaics startup Eki Labs",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZFhPUmpJd1pKYUlnZWRIQ09weTJFc0dtdVBmSnFjRjJKNFJQSERvRVQ4dlh1RmJ6b2dYUmRCYWptYnVmSkFVbVZ5dThGZFZ4WEtUd3NqLTg1a0dKLXRmUEh1VFBYdVlHXzd2QVZCRURjNnV6ZDJqVnNocUgxQzNtclZIM2hKUnZ4VWxhN2FSUQ?oc=5",
+   "domain": "app.dealroom.co",
+   "outlet": "Dealroom",
+   "published": "2026-12-09",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "agrivoltaics"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "13afdb4ecf9e",
+   "title": "ANEEL approves rules that could remove benefits from expanded distributed generation systems without authorization.",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOEFOUVNMcXFablFURnJtZXF5aUZTSEFCM19DWnNobEVxLVlISmEzUV9MS2xBaDRCUnJ3R0NJcElSbDQ1Y2NPUnAtTDdfc2VfcEVGMTNMWFhzZ0JCRUZvbV9tZ1NpdktSMlZpNlBQeGt2dWFWQXUyWmFINDRWNGtzTFppd2ozZTNnMzRXMm1wUUFsVGJBejItYjFlYnJhVlRYSDJRRDQwQlF2NG9hcEI0WXFBbVJoaGpQR21aNEhPN2RBQkJTQ3JnTWxGUmZPdDh3aWRVcg?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-12-09",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "085aba4fff14",
+   "title": "ANEEL approves increase in electricity bills in Rondônia and proposes a decrease in tariffs in Rio de Janeiro.",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQy0tTmlzOGNZeFRNNmZnNWFEazNxZ2xROFBmdTFBYTdNNElTTENRVFpqOVJnQVp1bWFhcGRjNlJlT2QwX2txTk95bWNvVk84R3F5b3dYQmYtbm5FNTM1YV9UdnZoSElKV29oeDBMdWxyQnU3NnN6Mm15YzBNeVdOZS03dmRaRGxy?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-12-09",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "7aa9a2b19674",
+   "title": "Zambia seeks developers for 300-MW floating solar park",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTVBBeFlEN2NSNVBpR3hOa2YtZzR6aTVJX0JycVVfOGlkdjJZYmc0WXJ1N0ItOEpqOWdrc1JEUnJxZUJCZTYtbmRzdDRJM093SUQ1ZG9mNU50d0xCMGRZRFN4TVhKcVpkTTNxR2xyZmtRaTJINW03RElwT28td09tTGlWcndGTnBhN0JwMmRtOGk2UHpzV0k3RVN3?oc=5",
+   "domain": "renewablesnow.com",
+   "outlet": "Renewables Now",
+   "published": "2026-12-08",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "d1cc2df34976",
+   "title": "What do negative prices in Australia teach us about energy prices in Brazil?",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZC1sdkJyS1VxWmN6QnB1ZGtSSEtLNmc2MVNjZEtIXy1fZm9FTDJDai1TcGREam9OYjRPLWxvSGFkOXRKaW11d3lCemk2WXIzdVJBdjBLcWlYeklzYmxxWFVBSnB5dU5qckJxRjRtdzhyNHlTSHUxMG5YWnVKNWFld0hjcVZSZ0F5U2RhclBmUkVYOGFKVU1mQVlYNEFlWVU?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-12-08",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "f2c9ca4b13da",
+   "title": "Webinar to Explore Farming and Solar Energy",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOS0p4YVozY0RWVm1sdnFsQmU3SGhQUXlSYk44WmF2cDB0Uk1RcTJrNkxpSTMtamFvS3JfN041cmJVSmRyNFo2Zm9mazM1OE9JVEVnV2RvNzgzcmtiaTA5bm1SeF84UWhsSU5YcHFzbXYwY2pJSV96VVExMUoyRFlpVg?oc=5",
+   "domain": "morningagclips.com",
+   "outlet": "Morning Ag Clips",
+   "published": "2026-12-08",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "agrivoltaics"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [
+    "farmland_loss"
+   ],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "3c456f75faa2",
+   "title": "US$1,45m jolt for Kariba floating solar project",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdVRYWm9KZnc4RHRCR0RZSHZxaWMwN0pyNDZ0Q0VtbmRjSmJjRFdWa0haQXFzd3JFQXRhNnpEbFR5VDEwZTVSbUJRdlJYNjZqZDUyMEQyaXY3bU9KQ2oyeHRWS0hwVElEQXVXaUlqazZRaUVLSkFlaVRsaVQ2SHRiUHI5QQ?oc=5",
+   "domain": "heraldonline.co.zw",
+   "outlet": "Herald.co.zw",
+   "published": "2026-12-08",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "4a2b0a6c703a",
+   "title": "Treaty Oak Clean Energy to host open house on proposed Rapides Parish solar project",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMjR1Skh1NXVVNG5YcV9US1A1bXB1QjN4ZlJQU2dxRFFmM1czSG9HMDZNQ2steVdlal9VbnFYSGJobHB5dFNIanZPcmM2Um5PZF94dndXdTF5RkplbTl4VU5TUUtMVVB5TUlCSjIyOXctcDY5REo2M1FSbTFxLTNmRHZ3TlNObTJUeFZfNDJKWkR3M3hsNWtxOVZuTVVVQkUyQ0ROWkg3U2FCRklVQWstZXUtc2tzeXFOMG52aWNRWXBXWVhqMV8w?oc=5",
+   "domain": "rapidesparishjournal.com",
+   "outlet": "Rapides Parish Journal",
+   "published": "2026-12-08",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_siting"
+   ],
+   "states": [],
+   "counties": [
+    "Rapides Parish"
+   ],
+   "via_states": [
+    "Louisiana"
+   ],
+   "cues": [
+    "forest_loss",
+    "support_energy"
+   ],
+   "score": 3,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "5b8a4d2ab752",
+   "title": "Swedfund Grants US$500,000 For Uganda’s 10 MWp Floating Solar Pilot Project",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb21EYnl5Q2tHQ1ZsN2NaVXJIZUFycVRscUVtZjJsRUFJbHRoTW4yZi0wZ0lqTmRWT1llVDdWcE5VRGtYWi1xSUh4a015c1lkNUU1LURhS2RaVHVYTmNtdjZBZE93V1A5Qm5kTDZCWXhmNDIydU9fYV9uT0J0bVJlVUNXdHZEN2pMTy05OG9Jdm5yZndxWHJCN2NHdnJ0NktYTEQycTRWUUJ6QVJHeXc?oc=5",
+   "domain": "solarquarter.com",
+   "outlet": "SolarQuarter",
+   "published": "2026-12-08",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "252ba0dba964",
+   "title": "Global Solar Council proposes common rules for agrivoltaic sites",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRGVTTFNrblB3X0ZiY2VQX1EzVm9hTmFrX2FFM0ZsejhtbHF4ZzhjZ0p5RWtCT3J5RTF3TFdtS1o4aVBDZXRlSHRpa0kyU3ZqUnRxR1FKUC1GOHI2Ti1WUjBmbXhXOU1UNmk1elhLazRUd0JieFhTOGFLczZKZnhyMGptX2h2V01mQVpGWUg0QS1selJ6MWxIUGFqWXFZLThNMHp1UVpPcGx4aXZEY0E4?oc=5",
+   "domain": "solarbytes.info",
+   "outlet": "Solarbytes",
+   "published": "2026-12-08",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "agrivoltaics"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "97864e1417b0",
+   "title": "Farmers and fishing communities oppose proposed AI data centre and floating solar projects at Ujani Dam in Maharashtra",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNc1RvdzhPN1JLQUxvbFFYVEJLVWdUckFRckc5dWs4cGNjbjZnNUxmTXplV3pQY0hHR2RsMDdaS2V2US1FUnpjb2ZleXdYZGFEanNTVkRobXFLSTJteE5iOEw5dUtJbGJ3S29uYkxRbFJOZ05HMkJOOUZFOUhYdHRCeFhnYl95OWVoaDdjWEd2WFFUOGhKZXNscmNralFBYVBURzd3eVdaUzVpTGxITWhhTWVqd1RuRGREdmdQM1JtckowSGVoRFFFT19fN2NoN20xbktaQ1pFWEZsSFBCeXNZYUl1Yi1XelIyMW1VTU1BXzNQMmZJ?oc=5",
+   "domain": "landconflictwatch.org",
+   "outlet": "Land Conflict Watch",
+   "published": "2026-12-08",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [
+    "farmland_loss",
+    "recreation_tourism"
+   ],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "3fb5deb383dd",
+   "title": "ECR in Distributed Generation: Legal protection of Distributed Generation I and regulatory risks of Distributed Generation II and III.",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSVhKVFJQb3VxYk5yX0g4a05mR2pudzkwWFlNaFFGeU5US3NEa2hnTzdpNmJBbmlCR00zWGtUbGhhRllxUTgyYjk4QWxyLUh6YkR1VGdjeDZRYkRmUkNUZE5uM2Vsa1ZpNkhSMFFEV2NPc3I1WmVqU2pJTDZSWnlUTHEzU2lacDk3ZmEwMzduQWFSdw?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-12-08",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "ea591b0a81bc",
+   "title": "December 8, 2026: Central Louisiana Daily Briefing",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS1FCaUdUN3NmdFcxa1lXaFR5dGEybnB3NllJSmFPb2RnNFZYMmlva2VtVzVsZkRNaENVQlAzVURXWHlIY1pZRnhsakVhWGFRRGg3TFg5R3AxMUxnbUJHTnNVeUQ1OWt5RXFqN1V4TXFtVDduUDFIYlhJMjI4NS1BdGtYVTYwaXNfMjlBOG5qQmxlMDhBTlctaw?oc=5",
+   "domain": "rapidesparishjournal.com",
+   "outlet": "Rapides Parish Journal",
+   "published": "2026-12-08",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_siting"
+   ],
+   "states": [
+    "Louisiana"
+   ],
+   "counties": [],
+   "via_states": [
+    "Louisiana"
+   ],
+   "cues": [],
+   "score": 1,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "e09206655fb5",
+   "title": "Blackout disrupts meeting. ANEEL Darkness strikes and transmission is interrupted.",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xMzJ1bjNkV3F4XzlhYWFTQzZCOGtYSnNUU0lVaVZDNmo1RHQ0cTlaUVdubVZvOWpiNGQxQWtYYUpPelpDbExId1JUUjBSMFhUSW5hcjdEQUVQZXVHZFIxQllSLWRHVlFKal9zV3NSQQ?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-12-08",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "0e9ae576de1e",
+   "title": "Africa, Asia Hold 18.4 TWp AgriPV Potential With Just 1% Farmland Coverage: Study",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUUNyWW1FZXc1Z3FPa18zZHVZVmJCY0dUeWRiNnpVM20yTFNmTTRhczlzN1htbk1sVUxrM3BfaEJnRVJUTk10VmFYSkxvZUpINDhaNEZWclBYYmU4TGVERTNjbzlFZUcwdkI1TFNQNjRaQkhEd1BKWnN4ZWdpZEF2RjlvVDNZeG9oczFvNVRIdTRCR01wRFdRejdTTjI4ZkxvUXJiMmNsN1djS0x5d0ZBU2N6Zk83U0FudHhhOFVMR0JNRGs?oc=5",
+   "domain": "saurenergy.com",
+   "outlet": "Saur Energy",
+   "published": "2026-12-08",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "agrivoltaics"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [
+    "farmland_loss"
+   ],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "4ea00a429740",
+   "title": "ANEEL approves the implementation of ECR ​​without discussing the valuation of the costs and benefits of distributed generation.",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcDlTdUQwWUpQYTN2bW5XZ3VYamdvcmxhR2k4cXRzQ0wzRlc4Uy1aVDFtbE9LMUR0YXZNRWNONkVld0hiLU5tcUQ0WU5UM3VNMkR5cEdXTUxTWlIyLTJIRDY0MmZoVTJaaGwtUndWUFV2aDMyYlg5aFZZWDNBVDZoQnJB?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-12-08",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
   {
    "id": "c462d2e82048",
    "title": "Zambia Seeks Developer For Proposed 300 MW Floating Solar Project On Lake Kariba",
@@ -102,7 +2763,7 @@
    ],
    "cues": [],
    "score": 1,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
    "weak": true
   },
@@ -153,7 +2814,7 @@
    ],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
    "weak": true
   },
@@ -226,6 +2887,28 @@
    "weak": true
   },
   {
+   "id": "3ea8d848f9a0",
+   "title": "Hybrid Power Station in Malaysia: Batang Ai Now Delivers 158MW",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPd1pvZ1VFMEZPQVdzN2dWVUtPT3VwbmRsOWd6a05PQnhSTlhQVWxJS0RhX05iOFRWb2o4WldydnhWRnBXeVBmZFJtcTJBc1psX083WUtGWUhqTDBiRnRHQVo1YWZJSy1SdFBqOEpiNWFMZ1pSTnRCZkQyNFJGcW1MRUlVa1FfNk5OajhVMlltcnFkT3NlT1VOT2I1d0xKMGhyTURvTnJsN3JpTU03WVlHa1dPel9VQkF2X3lLQ2xYX1JCUkQxSlZ0Z0QwdFhGWU16cmRzQVExbDlSU240SENPOElKcw?oc=5",
+   "domain": "constructionreviewonline.com",
+   "outlet": "Construction Review",
+   "published": "2026-12-07",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
    "id": "8e18d1c00c9a",
    "title": "How airports use solar power with batteries to avoid being left in the dark.",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOc09BODh4TFJ1ei1mN1hELS11aExDNHpQR01XczNvcFNVOTVtTE9PTENsZ0N0MHIzTHg3NUczczZ1SmlsdFlmV3dDc1ZHVm9hbllXV1RESVl6bmhjMXZZZjIzN0FLcGNQbjY2VEpFOXpkVC1RVTFTYkZubGxxUTI2ZFpFYzhSTWFUaGpCS3l3?oc=5",
@@ -243,8 +2926,36 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
+   "weak": true
+  },
+  {
+   "id": "39e24d6f1dde",
+   "title": "Governor Michelle Lujan Grisham. . Less pollution. More affordable energy choices. A cleaner, stronger New Mexico for generations to come.\n\nThe Energy Affordability and Grid Reliability Council’s 22 recommendations outline next steps to protect ratepayers, strengthen the grid, and advance New Mexico’s clean energy goals. Explore the recommendations: https://www.nm.gov/energy-affordability-and-grid-reliability-council/",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcjl4dVlFT3lMVmZfWmZqTXZRSU1fUmd5a1hWak1ubGJMX0RxVkhVU09FR0VqajRfeXNVV0xFU2ItU3hhNE9FVHNrNUpWWmZoc2lBNG5ucXFXZWgwNGRDRjZCaFYyckNjZW1BRGtlMV9qQVBCbkcyVWpkTjFCd3lnWjdtSzZjeXJBSnBCd0c5NWZaRUJvODd4VHRBVWFwODIwV0x4WmF4QmxleXp2amdr?oc=5",
+   "domain": "facebook.com",
+   "outlet": "Facebook",
+   "published": "2026-12-07",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_siting"
+   ],
+   "states": [
+    "New Mexico"
+   ],
+   "counties": [],
+   "via_states": [
+    "New Mexico"
+   ],
+   "cues": [
+    "support_energy"
+   ],
+   "score": 1,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
    "weak": true
   },
   {
@@ -265,7 +2976,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
    "weak": true
   },
@@ -311,7 +3022,7 @@
     "farmland_loss"
    ],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
    "weak": false
   },
@@ -421,7 +3132,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
    "weak": true
   },
@@ -443,7 +3154,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
    "weak": true
   },
@@ -467,7 +3178,7 @@
     "benefits_doubt"
    ],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
    "weak": true
   },
@@ -535,7 +3246,7 @@
     "farmland_loss"
    ],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
    "weak": false
   },
@@ -581,7 +3292,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
    "weak": true
   },
@@ -605,7 +3316,7 @@
     "farmland_loss"
    ],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
    "weak": true
   },
@@ -632,7 +3343,7 @@
    ],
    "cues": [],
    "score": 3,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
    "weak": false
   },
@@ -656,7 +3367,7 @@
     "drainage_erosion"
    ],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
    "weak": false
   },
@@ -680,7 +3391,7 @@
     "drainage_erosion"
    ],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
    "weak": false
   },
@@ -709,7 +3420,7 @@
     "concessions"
    ],
    "score": 1,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
    "weak": true
   },
@@ -731,7 +3442,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
    "weak": true
   },
@@ -753,7 +3464,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
    "weak": true
   },
@@ -777,7 +3488,7 @@
    ],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
    "weak": true
   },
@@ -897,7 +3608,7 @@
    ],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
    "weak": true
   },
@@ -942,11 +3653,11 @@
    "counties": [],
    "via_states": [],
    "cues": [
-    "water_quality",
-    "support_energy"
+    "support_energy",
+    "water_quality"
    ],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
    "weak": false
   },
@@ -1217,6 +3928,28 @@
    "weak": false
   },
   {
+   "id": "182eb130d39a",
+   "title": "Japan goes small on solar as rest of Asia goes big",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbktXbnV1TTFodURzMk5JdEh3Z0swVzhZQWcycUxjSHFRdWtQVElkQWRsWmEtMi0zX3dLM1RtcWc5UGZkUUZwUUk4bU1YMnBDMnE0R1E4c2E0VjNvZTZXeUZBbXVmdEdLQkloVFBDSmdwbGx0Yk1OLU5mT1RfVVVWcHoxR3lDdWtUUllPcE9rZnVWZmdGSFhpZ0xVbDM?oc=5",
+   "domain": "asia.nikkei.com",
+   "outlet": "Nikkei Asia",
+   "published": "2026-12-04",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "agrivoltaics"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
    "id": "a2b639f629b9",
    "title": "How to sell storage to those who already have solar energy",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNLW5JY21CNkptNzg5cXNpck1zMmtmOGZ3Wk1rZ3JySElEQjVSX0NUNjNDV3p1MjlvSFVOUkdieFI1MC1FUnB6U3Y3TDFYbHBhbWFiTVl1UTV5aUlKYnhCdmM1UzEtdGtOZ1VUWm9DNkFOQ1E1OXZ0dDI5aDJiWWVRd05zS09QSVFuUENaX2xTX2M4SDFUcE1teGFMRHE?oc=5",
@@ -1256,7 +3989,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
    "weak": true
   },
@@ -1300,7 +4033,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
    "weak": false
   },
@@ -1470,7 +4203,7 @@
     "tribal"
    ],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
    "weak": true
   },
@@ -1587,7 +4320,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
    "weak": true
   },
@@ -1611,7 +4344,7 @@
    ],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
    "weak": true
   },
@@ -1633,7 +4366,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
    "weak": true
   },
@@ -1655,8 +4388,30 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
+   "weak": true
+  },
+  {
+   "id": "6f4336b89b0a",
+   "title": "Removing obstacles and accelerating the progress of 4 energy projects proposed by EVNGENCO3.",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd0hWNVJpd0Y3dzVzZXlXeVZPZEFRdEJmM3JFUXZYQTRnOXZMc09UQnRFRlhOcUZ3TWVnZDlWWUlHaS1oV3JoMjNaTEhBM011QjVjazdScGtSUkdQeFpIMWJUbEJnYXBVY1VGb1RseUdoclNZZVB2M1E2VF94MU05V2loSjllWnFYWFBxUy1JNzRCQm91bHRiXzcyYTB5bTEzeXBN?oc=5",
+   "domain": "vietnam.vn",
+   "outlet": "Vietnam.vn",
+   "published": "2026-12-03",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
    "weak": true
   },
   {
@@ -1701,7 +4456,7 @@
     "farmland_loss"
    ],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
    "weak": true
   },
@@ -1811,9 +4566,33 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
    "weak": false
+  },
+  {
+   "id": "865d0bd93c12",
+   "title": "Energy developers, lawmakers find common ground on permitting changes after years of failed efforts",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVXhKaE50aWZ5Wmg2bnMyRmFwTmRwTW9Nb2F0T2M2enV3YWNySk4zYkpPb2JOSTVBVmN1bWc3SlIxUHdRTFpsREpyTGxYRVBHRlFTRWNSVXZhYnhIeHp4aVlvWXZ4X1VBb2NjQ29IQTZoWmY4ME11SFk4eHhXNnNZRW1SNWg?oc=5",
+   "domain": "standardspeaker.com",
+   "outlet": "The Standard-Speaker",
+   "published": "2026-12-03",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_siting"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [
+    "New Mexico"
+   ],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
   },
   {
    "id": "df2a69b290c9",
@@ -1879,7 +4658,7 @@
     "farmland_loss"
    ],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
    "weak": false
   },
@@ -1906,6 +4685,28 @@
    "weak": false
   },
   {
+   "id": "857594ebdfc1",
+   "title": "Designing solar projects for successful hay production",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNXzJsV3FrWU1PaXR5dU5VMXNNLUFEMThkNkRwb2FtYl81Tjl6Sm9SVUVVbmJPSzhQcjlZckxMY1oxMXBtU185RHg1SVZjRUgyNjlZQWNCaVFjSnppUEJSZ0JmOWJ6Sm5TNkt2bS1zcG1Tbk4wUlJBRElhR3hnSHBMQWdocmppUVhqaExFTA?oc=5",
+   "domain": "canr.msu.edu",
+   "outlet": "Michigan State University",
+   "published": "2026-12-03",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_siting"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
    "id": "88b5f9ff1215",
    "title": "Combining PV and Farming Can Be a Win for Energy and Food",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONXhhYmpTQ0VyQ3BsNnBHakh1Q2ZpRWpEWUs0UmoyQ09ETnYweWdhWXg0V0pSNEZ2ajB3ZU1UX01QOFRHaWlsckM4YmNnUXQ5THlROE9ka0o1X1RLMVc0eE1BQ3JNa3BmZXkza3NMQ1lkRUVQRm5GMlRmVHVpeWNrbnpoRE5PdFNsU1M4MW95RVZqdF9jeGc?oc=5",
@@ -1927,6 +4728,28 @@
    "score": 0,
    "last_seen": "2026-12-08",
    "first_seen": "2026-12-08",
+   "weak": true
+  },
+  {
+   "id": "752ef38fac86",
+   "title": "Cochin airport’s golf course sets an example in sustainable energy",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNX3pmMGRkMVJxNVFWel90aHZDVEZ5RVdUQzdLd2RBNGlHYVB2UGJmSnNaTlJXVDNrRVA3SGVSNUZNWE9OTTB5N0thektMaEpzM29OZ0VQVTAweThscFlEa0lSdDhRVVFJb2hpYzN1RXM3a1RsRkQ5R2NVOE4xMDJwRy1LZ2tjekgyS20xUFRPa2h6M1VVejE3LVVUaFh2eUVmMmc0bHNnMEdvQjFXdTh5WG1aZXNCX1MxdEVZ?oc=5",
+   "domain": "indiagolfweekly.com",
+   "outlet": "India Golf Weekly",
+   "published": "2026-12-03",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
    "weak": true
   },
   {
@@ -1971,7 +4794,7 @@
     "farmland_loss"
    ],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
    "weak": true
   },
@@ -1995,7 +4818,7 @@
    ],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
    "weak": false
   },
@@ -2177,7 +5000,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
    "weak": true
   },
@@ -2223,7 +5046,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
    "weak": true
   },
@@ -2313,7 +5136,7 @@
     "farmland_loss"
    ],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
    "weak": true
   },
@@ -2357,7 +5180,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
    "weak": false
   },
@@ -2381,7 +5204,7 @@
    ],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
    "weak": true
   },
@@ -2452,7 +5275,7 @@
     "farmland_loss"
    ],
    "score": 3,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
    "weak": false
   },
@@ -2703,7 +5526,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
    "weak": false
   },
@@ -2769,8 +5592,30 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
+   "weak": true
+  },
+  {
+   "id": "5c5d68ca6910",
+   "title": "What happens when solar panels cover a lake? Scientists found an unexpected effect on fish",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTFg0T0tUTDhZLXpfU1ZJMWpHODl5ZWRpVGkteUJXNERNQ3B2VGVtem1nbGRRcFpPZS1oTVRrQnBHYmdOcl9DRUhNS3dtMG5KcVV1Tjk3OFdyR0JwM080eFpYeXZyYW1LUVpJdXZIbnpzeGp6RUtLTEw0TWFTbGtpRlAwZFRMSHFnR1hWN2hBQnlTS0FqUXlRc2F5Umc4ckFPajFTQ2hQTy1oNFNNTUhQbVEwcU1FdjZMcmY3eHBYRnVxRE5ZQ2lrelVwSFkxS2YzenlZSmI1UHozMGFXTXhjRjVDQUhzUdIB6wFBVV95cUxNc1p1ZTVYUkJJWFh3S05IY1k3QmlKQjQyT0dUQ2UyWXBjTHpEVFhxUEtNZkpZRGN6NWhvTl9uZDNacDluNThoOUdBRmdmeHg5a1VELXZmWWZCRE9EdmM1RnFMNkgzZVdsLWlzZVB3VnF6bUFKOFVzM1F2azdXMkNZRXJZOXE0MWxXOER5eWRvbllTOG5NY1BWTGtGRWxHcktGQm9lT2pzOGk5bjA4MGhwTnRNNnVoSmpscXRkSVpFc3h6RC03YUNFZEhYeUJjbmJIb2lSMTJEeG94bGc0T0xTRnRsdk92RUNWTVlv?oc=5",
+   "domain": "m.economictimes.com",
+   "outlet": "The Economic Times",
+   "published": "2026-11-30",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
    "weak": true
   },
   {
@@ -2813,7 +5658,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": true
   },
@@ -2911,7 +5756,7 @@
    ],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": true
   },
@@ -2955,7 +5800,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": true
   },
@@ -3001,8 +5846,30 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
+   "weak": false
+  },
+  {
+   "id": "b7de7617246e",
+   "title": "Huge potential for floating solar",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNkJrQkhxNDFQa29aaDlkN19rM1FORkpLaVJibGwtbG51SGVra1dVUnMzcnFIUVJOQV9aOS1uclhJb3RnN280NGdVY19ZOGgxODZNc1E0VV9JcnhrMmtUVHVUaklDV1JvVVo3ZXR0ZEIwVnlIVllJakkwLWhWTjg3bw?oc=5",
+   "domain": "innovasjonnorge.no",
+   "outlet": "Innovasjon Norge",
+   "published": "2026-11-30",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
    "weak": false
   },
   {
@@ -3023,7 +5890,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": true
   },
@@ -3157,7 +6024,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": false
   },
@@ -3247,7 +6114,7 @@
     "water_quality"
    ],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": true
   },
@@ -3293,7 +6160,7 @@
     "farmland_loss"
    ],
    "score": 0,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": true
   },
@@ -3321,6 +6188,28 @@
    "score": 1,
    "last_seen": "2026-12-01",
    "first_seen": "2026-12-01",
+   "weak": true
+  },
+  {
+   "id": "8c55e785983b",
+   "title": "Solar power set to transform Indian agriculture",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSDJwVnZ3cHZCbjFKa19RdEVsMzFwQ01jZjVEMEFfRFRES3pDdm9mT0F0Uy1JdU11OG9NUUxQV1BsNzM2VnIxNVg4YnFuZlJPMHVJc0R0eE5nbE1XN2x6LVY0V1c4Vk1nUUczZ3dWOEhjb2Q1T0R4ak43a1U1TXAzbnNiZTVuQjRXa0doTkdDbw?oc=5",
+   "domain": "timesofoman.com",
+   "outlet": "Times of Oman",
+   "published": "2026-11-28",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "agrivoltaics"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
    "weak": true
   },
   {
@@ -3411,7 +6300,7 @@
     "rural_character"
    ],
    "score": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": false
   },
@@ -3433,7 +6322,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": true
   },
@@ -3455,7 +6344,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": true
   },
@@ -3477,7 +6366,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": false
   },
@@ -3499,7 +6388,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": false
   },
@@ -3545,7 +6434,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": false
   },
@@ -3567,7 +6456,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": false
   },
@@ -3589,7 +6478,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": true
   },
@@ -3641,7 +6530,7 @@
    ],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": true
   },
@@ -3687,7 +6576,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": false
   },
@@ -3709,7 +6598,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": true
   },
@@ -3823,7 +6712,7 @@
    ],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": false
   },
@@ -3893,7 +6782,7 @@
     "support_energy"
    ],
    "score": 1,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": true
   },
@@ -3971,6 +6860,28 @@
    "weak": false
   },
   {
+   "id": "451e02b9e380",
+   "title": "Researchers find solar-powered hydrogen rail system could achieve LCOH of $10.47/kg",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb2N0eVQ3akxLcFFvZjhjSUhid2Q3dFFCQ2FkYWotWlV0MzkzNlk0WUZmaFZJc2FGOWV4aThISmEwMUl5Z0tONmdBRkFUTkcxWDFOM24tcTNTc2JoSnF5SWt5SmxNam5hejVlLTVoQ09ScXBVSmtxbC01dFVyOTUwTEFhRWhsZUpKZ196ZV9sV2JUMFM3SFVwRjhTVWNpYWxESzN1dHd2TnRRV2RMZGRGekpHMDc0dmhsLWRvMUE5VQ?oc=5",
+   "domain": "pv-magazine.com",
+   "outlet": "pv magazine Global",
+   "published": "2026-11-26",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "agrivoltaics"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
    "id": "294c88776999",
    "title": "Montezuma County residents are divided over utility-scale solar farms",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZzBmU2Z4eE5wanQ4NHk3cmprZzc2czlFVEQzUnpRN0FXS25xOHJyM0VIRnNlLVpkM0lBVkVZR2tQM2FjVmdXd0lWb05QZTBQM0lzaGYtZ0gtcFRJRUNOVTVzSlpxOHoyWUt1Qi1fTl9uc24yQ3VGeU1XSFN6c1pjRHhzY1MzYU1JOEdyZEhWRFFsYnhFWjN1RGVzWmZJSjVSQ3VESnItdUd3QTZNZkE3OFQ2aE55U2pBRWVxU2ZiVVdzZzRtRG5hNEp3?oc=5",
@@ -3992,9 +6903,31 @@
    ],
    "cues": [],
    "score": 4,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": false
+  },
+  {
+   "id": "e375621d0b11",
+   "title": "Itaipu completes modernization of transmission system between Paraná and São Paulo, at a cost of R$ 2 billion.",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQXdSTWtWV2RhU2ZMYlFKYTZFdF94clVzTGFTOGdSTzBDU3JBSWxZZkgtNVRqWU1KVDFDcVpfdWhaeThVa0F2ZzRSeW1XWFdqQjF2RncwR1BJNXU0bjh4TjlfRUt1aGpScDBOQk1UYWVmMkRFc1BteWRIa0pKM01vZkNXZkRYMUhBSDRyc09odlA5YmVtZDdGNXVPMk1Ed2FyZlRkRFcxdkVHTHdPSUxpNE93SjN6NnNnX1FDUFlYcFA?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-26",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
   },
   {
    "id": "ee0f57f05331",
@@ -4080,7 +7013,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": true
   },
@@ -4128,7 +7061,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": false
   },
@@ -4172,7 +7105,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": true
   },
@@ -4194,9 +7127,31 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": false
+  },
+  {
+   "id": "2f9b0ce2b549",
+   "title": "WEG positions itself as a protagonist in the 1st battery auction in Brazil.",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBKVWtBV0NaZmxRREtXWUg4MjY1WnY5Q2gwcG5KaU1BcGNhb2xXaExtMUtpQWdjbjRmZGtYSERUbmxnYWJWZGlRRi1NbFFxZ0h1bUd3X05TYUJKYkI2N2VvMTFfV2loc1pHV19aX2pXOA?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-25",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
   },
   {
    "id": "d278144a95bf",
@@ -4216,7 +7171,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": false
   },
@@ -4262,7 +7217,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": true
   },
@@ -4312,7 +7267,7 @@
     "benefits_doubt"
    ],
    "score": 1,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
    "weak": true
   },
@@ -4334,7 +7289,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": true
   },
@@ -4356,7 +7311,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": false
   },
@@ -4400,7 +7355,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": false
   },
@@ -4428,6 +7383,28 @@
    "score": 4,
    "last_seen": "2026-12-01",
    "first_seen": "2026-12-01",
+   "weak": false
+  },
+  {
+   "id": "f73ef649409a",
+   "title": "Escelco presents 250 W solar module for agrivoltaics",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQmg3ZzFrREJKeVJhV3RYR3ZjLWFuSUZEenBQWnFOck9NaTJLVGlYcGxtaDBXUWtySlM2a3BJS1NnWHVJQ2VXSXdCc2JDT1UtRV9SYWMwdkdGSlBkOFZHZTZTLW41T0dxalEtTmx3bndjVlpvZ0dGYk0xSm9QdFktZkloRFpRYWF5NXptMTV1ZDNqMlVPYUo0?oc=5",
+   "domain": "pv-magazine.com",
+   "outlet": "pv magazine Global",
+   "published": "2026-11-25",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "agrivoltaics"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
    "weak": false
   },
   {
@@ -4475,6 +7452,34 @@
    "weak": true
   },
   {
+   "id": "529454b1a427",
+   "title": "Colorado drought numbers improve drastically at the cost of floods",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcmRIazJia3JtMzdmZC00bEY3U2hIQklnM0NJWGlpOGdkTFZla2FFejFZZXB1bXlPR2g0MThoRjMxWFZXMENzc2gzWDhDT0ZWcUNMUFdCTEUzbDJoeXhMVE1MNVl6eHJ0MDJCdHpfYkp3YmEyYm53eXh3R09sZ011aEpRek5QNGJYanhkQVVnMEdzNHl5V3c2dzNVNTRyYkU?oc=5",
+   "domain": "gazette.com",
+   "outlet": "Colorado Springs Gazette",
+   "published": "2026-11-25",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_siting"
+   ],
+   "states": [
+    "Colorado"
+   ],
+   "counties": [],
+   "via_states": [
+    "Colorado"
+   ],
+   "cues": [
+    "drainage_erosion"
+   ],
+   "score": 1,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
    "id": "a15255e39b8c",
    "title": "COP31: Preparing projects on the energy transition agenda",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PbmZTa3ZvNl95dkVBbUlIRUNUN2VxSkhmdDRTaElQejM4M053VzRrN3UzbDlvZXl0X25CTW5naGZPRkVUT3hvQW41N1JZMm42NnJGNDUyb3BJeHBJLWlHclhNWE5lYTZ2OGtqdXItQ1I?oc=5",
@@ -4492,7 +7497,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": true
   },
@@ -4540,7 +7545,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": false
   },
@@ -4562,7 +7567,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": true
   },
@@ -4590,9 +7595,79 @@
     "benefits_doubt"
    ],
    "score": 1,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": true
+  },
+  {
+   "id": "1cc0efe12489",
+   "title": "Where Does Texa Data Center Boom Go From Here ?",
+   "url": "https://oilprice.com/Energy/Energy-General/Where-Does-Texas-Data-Center-Boom-Go-From-Here.html",
+   "domain": "oilprice.com",
+   "outlet": "oilprice.com",
+   "published": "2026-11-24",
+   "sources": [
+    "gdelt"
+   ],
+   "topics": [
+    "solar_siting"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [
+    "Texas"
+   ],
+   "cues": [
+    "benefits_doubt"
+   ],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "bd632ced006e",
+   "title": "Türkiye’s first YEKA floating solar plant to begin power generation in early 2027",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcHM4bzNBcFF4MU5QNk9NVWg1b0pBTXJCeWpEa1Y1eFVsX0FLUkc2c3kwVU5XcjhXZjBQTzA3UEthOHQ4ZjBTaUM5UTNMSkFQX2REd3IwMVFpUC1zcnVQN2ZpYmxsME1INWhCT1JMZTlsUGU1U005d19BSk1RTllhbXdYWVpFU3k2ZTA4NExLOWZLRXdDSzI1U2Z5X3J4bmZSYXQ1aURSRXJuSzduM0lYZEdVNllxUHl1aFZxa3RB?oc=5",
+   "domain": "hurriyetdailynews.com",
+   "outlet": "Hürriyet Daily News",
+   "published": "2026-11-24",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
+   "id": "084c294b56e4",
+   "title": "Türkiye's first floating solar plant to generate power early next year",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYnQxaFhxT01fRDgwVkNRZ2RLQ2ROVWh5QlhvSEVtZFk5UDJRY19ubVRLYUJjQVQ0cllhc0NRMmNvbmNHYTZLbFU0cE05eDdBM3lDblJyeTdRQXlNRWNxblBiVXJCdnN3dWc0WU9aMWp3Q3lROURPVmpHMjBNX3RBT2ptYi00VjEtTFBMZGRJaGF4ejIwQ3FOa21QTG5lSmdYOTJubGI3NFpNQ1hvaFl3?oc=5",
+   "domain": "en.yenisafak.com",
+   "outlet": "Yeni Safak English",
+   "published": "2026-11-24",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
   },
   {
    "id": "4687089b10db",
@@ -4612,7 +7687,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": false
   },
@@ -4634,7 +7709,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": false
   },
@@ -4656,7 +7731,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": false
   },
@@ -4678,7 +7753,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": true
   },
@@ -4706,7 +7781,7 @@
    ],
    "cues": [],
    "score": 1,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": true
   },
@@ -4739,6 +7814,78 @@
    "weak": true
   },
   {
+   "id": "f5452bde3c76",
+   "title": "Ronma reports suspension of registrations for 585W modules at Inmetro.",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTWd3VXQ2UUwtcXFMOENlc2VDQ1J2U3AzUGt4N0ZOQ1JxRHZTbFF4QXlVUndVS2x4cU9VV0dwYWNEWkJJSDM4a1NIbUdSZGFsZm8zWGpYcDhvZ0FVODJHbFhJSjZ0WkdhaGFQVXhBTzdtWVlmRml0dldSclktVTQwM2RHWUZnSHM?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-24",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "bad79973f0d4",
+   "title": "Researchers find up to 2.28% annual wave-induced losses in floating PV systems",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOVQ0YUlUdHpLcnU0UzRYU0NPTFdNMjVDbEd6cS15SWRYQjJBRUFORFJWNjVzLTAzZUtfTm13cUdVeDVLaHI4ZFlhQkdwTFJlYlBZa3FCeWhRRVMtX2JhQ096aFhhZk9KUmUyRjRyczBieFh3M2FPQ1cwQmQ4M2pBa0wtQ2RqaTlDR05aX3BmT1dqS0MwQU5EWUdDdGtSblh4cGNaMUg0THN6LWdvN1lHTE5rbnNhOUR0?oc=5",
+   "domain": "pv-magazine.com",
+   "outlet": "pv magazine Global",
+   "published": "2026-11-24",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "3c17e175dbb9",
+   "title": "New Mexico attorney general probes data center approval",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUXRSRGVqZV94Q0hNRGFMV0o4YkF1RXJ1TXNNQXRPeFQ1YWxqQlMwN3ZKNkFDYU1uWm5Qa0k0RTRXVE5qTWpmWTdUYllMMHFDMlZDbE45ZUJMSDF3WndYUy1nWHQ2WlFINk94OEZZR09qay1Dc1IyTVBGNEtfMVRYNUY0bGljVHFXOXZTbUFlTQ?oc=5",
+   "domain": "bondbuyer.com",
+   "outlet": "Bond Buyer",
+   "published": "2026-11-24",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_siting"
+   ],
+   "states": [
+    "New Mexico"
+   ],
+   "counties": [],
+   "via_states": [
+    "New Mexico"
+   ],
+   "cues": [
+    "benefits_doubt"
+   ],
+   "score": 1,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
    "id": "10798bcb5e28",
    "title": "Meet the ‘lambmowers’: Sheep keep Howard County solar farm trimmed",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OWHc5VE41Z3RiTUpKR0tDdFB4cDJzMmZnWUNIOXNjZ1l1TWZFOFF4Z1I1eEVOOXBmNUdpaEY2Ync0RVJQaUFlV0hzMGNHbWg0b3UtRkxnVEpvMGNJdTFJT2N3UnVtcGhSVXk2Zk1vNkZ0cmcw?oc=5",
@@ -4758,7 +7905,7 @@
    "via_states": [],
    "cues": [],
    "score": 3,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": false
   },
@@ -4780,7 +7927,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": false
   },
@@ -4802,8 +7949,30 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
+   "weak": true
+  },
+  {
+   "id": "8e0c9bcc3e7f",
+   "title": "Casa dos Ventos will supply gold mining with wind power and carbon credits.",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObm84X2VUeEZ4dERIbkRVV3daU3lzekdIVVNTMnBDQmRwbk1CTkhGaE9PX1AwTG5xSkx6MkRfVkJJWS0tNU8tYUVPRTNJTHU1WVRmNzhiT2h1UF9EN2JCSFJZcWZqMGVrMklIZDB3RXNyeEN1aFJsN3VpekVvYURWTXZlckVRUQ?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-24",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
    "weak": true
   },
   {
@@ -4828,7 +7997,7 @@
    ],
    "cues": [],
    "score": 3,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": false
   },
@@ -4872,7 +8041,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": true
   },
@@ -4894,7 +8063,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": false
   },
@@ -4916,8 +8085,54 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
+   "weak": false
+  },
+  {
+   "id": "3288a96dae4c",
+   "title": "ABEEólica goes to the Supreme Court against the exclusive cost of batteries for generators.",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5MOHBTSFBEelE3ejBaZU5zcHViZEc5Nm5NTkdpWTBQTWxsY2NtTHJPc3RpWi1xYzQ0RjNfTlh5UmpJUmN1dURMdzZYOHBzYTB5WUJSYzM3bWprdU5PbDZUX2xIbjltTExsNzFWa2FZYWtTQQ?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-24",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
+   "id": "b6a5f4e0fa3c",
+   "title": "A 120-acre flooded gravel pit in central New York is getting floating solar panels engineered for 69 pounds of snow per square foot, the heaviest load of any floating array in the country, with transformers and switchgear riding on custom barges instead of farml",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBmdENGdUVGZ2pYeUJsNlF0b0hVaW9LYUYzMnpXUmthMTd2dG53ekdxYl9CTV9XOEUwSmt3bkYtNE95cVEyelg2bWU0cGVjeFZvMVBUYlhoZ0RTcDlVQjlPNkJKMXlqYWtOWk01aVg3N1ZCUWMyQnUw?oc=5",
+   "domain": "autonocion.com",
+   "outlet": "Autonocion.com",
+   "published": "2026-11-24",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [
+    "drainage_erosion"
+   ],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
    "weak": false
   },
   {
@@ -4938,7 +8153,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": true
   },
@@ -4960,7 +8175,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": true
   },
@@ -5026,7 +8241,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": true
   },
@@ -5070,9 +8285,33 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": true
+  },
+  {
+   "id": "4b3cc1dde542",
+   "title": "Plano City Council to review proposed 1,500-acre solar project",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPckFhOWZPaXR5ZG5nM3ZWbnY4TzJrUlpmX2dXb2NSOEVISXpJc01tTWltdURLamVvVTg2a2hKWTB1R2ZvRlRXVXFRUXA4bnFJc1pKTEFmNHpBWl9vVWhYTEZUb1h6dkp2d2NvQk1GekVhdjZZczFIV3ZUcm9DZ3YtblZHdlpnMHNuS3plc2hSc0lpUFM3aGh1ejgySXdQRU4ta185Y2QwMElTdWFYZnlJTktLUDZiMXZWQndraUY1Xy1kR1NVSVRiNE94S05GOWgwcVBXSkVNVUp4NnRmWFVqX0pFZGliZw?oc=5",
+   "domain": "wcsjnews.com",
+   "outlet": "WCSJ News",
+   "published": "2026-11-23",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_siting"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [
+    "Missouri"
+   ],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
   },
   {
    "id": "6e45b6de1967",
@@ -5184,7 +8423,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
    "weak": true
   },
@@ -5212,7 +8451,7 @@
     "land_use_conflict"
    ],
    "score": 4,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": false
   },
@@ -5239,7 +8478,7 @@
    ],
    "cues": [],
    "score": 3,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": false
   },
@@ -5263,7 +8502,7 @@
     "concessions"
    ],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": true
   },
@@ -5313,7 +8552,7 @@
     "benefits_doubt"
    ],
    "score": 1,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": true
   },
@@ -5425,7 +8664,7 @@
    ],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
    "weak": true
   },
@@ -5449,7 +8688,7 @@
     "farmland_loss"
    ],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": false
   },
@@ -5542,7 +8781,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": false
   },
@@ -5586,7 +8825,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": true
   },
@@ -5638,7 +8877,7 @@
    ],
    "cues": [],
    "score": 4,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": false
   },
@@ -5664,7 +8903,7 @@
     "benefits_doubt"
    ],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": true
   },
@@ -5730,7 +8969,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": true
   },
@@ -5827,7 +9066,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": false
   },
@@ -5851,7 +9090,7 @@
     "farmland_loss"
    ],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
    "weak": true
   },
@@ -5873,7 +9112,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": true
   },
@@ -5895,7 +9134,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": true
   },
@@ -5965,7 +9204,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": true
   },
@@ -5990,7 +9229,7 @@
     "support_energy"
    ],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": false
   },
@@ -6036,7 +9275,7 @@
     "drainage_erosion"
    ],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": false
   },
@@ -6112,7 +9351,7 @@
    ],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": true
   },
@@ -6138,7 +9377,7 @@
    ],
    "cues": [],
    "score": 1,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": true
   },
@@ -6162,7 +9401,7 @@
    ],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
    "weak": true
   },
@@ -6212,7 +9451,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": false
   },
@@ -6260,7 +9499,7 @@
    ],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": true
   },
@@ -6284,7 +9523,7 @@
     "drainage_erosion"
    ],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": true
   },
@@ -6330,7 +9569,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": false
   },
@@ -6352,7 +9591,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": false
   },
@@ -6442,7 +9681,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": false
   },
@@ -6486,7 +9725,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": true
   },
@@ -6508,7 +9747,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": true
   },
@@ -6530,7 +9769,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": true
   },
@@ -6598,8 +9837,30 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
+   "weak": true
+  },
+  {
+   "id": "f9d73b38fedb",
+   "title": "At This South Jersey Research Farm, Students See How Science Enriches Local Agriculture",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUVpDbTB5MnVMR0VnZmRpUEJCMklxdzJnRkZidWt5ejhGYWNMNjYzcVcwWmVGUGYtVHhVb3lRNWJFZDdERUN0NDVodS10d1psTjk1U0NJTjBleFJ0Snpsd1JnN2tnNkY4V3FIYk1tSHJHVktUMExtN09SdFBZSnFWVEtyZ0NFbVBFUFIyUnI5UzBHNl9aZ0ZUeXJfWFBKQ2dEeE15UmFRV3MwUmM?oc=5",
+   "domain": "rutgers.edu",
+   "outlet": "Rutgers University",
+   "published": "2026-11-19",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "agrivoltaics"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
    "weak": true
   },
   {
@@ -6624,6 +9885,32 @@
    "score": 0,
    "last_seen": "2026-12-08",
    "first_seen": "2026-12-08",
+   "weak": true
+  },
+  {
+   "id": "126e616974ef",
+   "title": "Ameren Gas Plant Near West Alton, Missouri Draws Concerns",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbndhSTBJS3dSdFZBSU00djRIa1FDc3R4VG1VVHBpZmx4Q2xnLWxVUy1zZnNpQ3AtbktXaTNVMTNwN2tBbjhUYWJzajF5RWU4QzlCcnVpNDZGRXhzUms0cW9YTmtjQ0hjekFJZ29vRlVEUEsydDF0WGJkRjlEaDJvY2Q4T3I5azUxNFFEUjZnUUpVWGVTRWxURkpiTkpWZXJfSmNj?oc=5",
+   "domain": "hoodline.com",
+   "outlet": "Hoodline",
+   "published": "2026-11-19",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_siting"
+   ],
+   "states": [
+    "Missouri"
+   ],
+   "counties": [],
+   "via_states": [
+    "Missouri"
+   ],
+   "cues": [],
+   "score": 1,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
    "weak": true
   },
   {
@@ -6694,8 +9981,34 @@
    "via_states": [],
    "cues": [],
    "score": 1,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
+   "weak": true
+  },
+  {
+   "id": "a54af1c16d74",
+   "title": "Will Pattiz: Trump administration pushes data centers on public land (Writers on the Range)",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNU4zRlVQWi16blZpTVM4TnVQclRDN3pnU0NoeTJKcjA0MEk3MUd1TEg1UlMwSVNmUWp0Yl9pTXdzSHlpZkZhcFpyaE1LV2VpeF9NUjZCNjIyZE5sbWU3ck9aenBjbjZyaWVXTjVuM1FGQ1V6Z2lyblF3ZElCTE9uY2FmV3pWSTdCbVZ0UWs2dGxNOHBXME5KLUppb1JCRk1ULWZNU0tWcW9BbWZidzdRdkRvR0F6b2hMZ3diZ1NnTGMweDNsT1hCRlJ3QQ?oc=5",
+   "domain": "greeleytribune.com",
+   "outlet": "Greeley Tribune",
+   "published": "2026-11-18",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_siting"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [
+    "Colorado"
+   ],
+   "cues": [
+    "benefits_doubt"
+   ],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
    "weak": true
   },
   {
@@ -6880,7 +10193,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": false
   },
@@ -6954,7 +10267,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": false
   },
@@ -6976,7 +10289,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": false
   },
@@ -7026,7 +10339,7 @@
    ],
    "cues": [],
    "score": 3,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": false
   },
@@ -7116,7 +10429,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": false
   },
@@ -7145,6 +10458,28 @@
    "weak": true
   },
   {
+   "id": "c10e33fecfc2",
+   "title": "Launch of the Indonesia Solar Energy Outlook 2027 Study and the Policy Brief on Streamlining Licensing for Floating Solar Power Plants (“Sun on Water”)",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxON3A1eU1yX0h3ZkRRY0RMRDZ0V1dkd2JMdTNaNjlXckhlLVpxUFlsRjVBUERvaDNUeVNiRzl4c201NXBJWmFoMmRPU29lMDl3OVByMkFWQmZ0RXkweUs0MktNY1Rxci05UDN4NHp2eHZ5SXFSeTVsVlAyQ3hXb1VweFhxYUx6c2VJTWk1bDd3dVpDelV2b2xtSmlZdUlSeDFjZzdDLXhSdVBsWGIwd2NORkdWWjN2czNJN20xV3FDQ3ZaeHhDNk4zODhqbTZjU1JHUG5DaU9QRjgzWlhrR2c4WEI4MWVhNjNTR0laZmlZbU9fQW5xZHRma29UeTlRcGRoa1N0V0VJSW5oN0E4MWRF?oc=5",
+   "domain": "iesr.or.id",
+   "outlet": "IESR",
+   "published": "2026-11-18",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
    "id": "643fb8fd505f",
    "title": "K-water to Expand Floating Solar Through Public-Private Cooperation, Lowering Regulatory and Cost Barriers",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02a2VQenhlNmxhWWpScjltTS1CaHRLbW1nRk90VmpVaGxQZHlFblcxd3hOOXo2TTdYbWVENU1EanhNWXRFX3RwclJ4UmYtS29ESEllYUI5YVY?oc=5",
@@ -7162,7 +10497,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": false
   },
@@ -7211,7 +10546,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": false
   },
@@ -7347,7 +10682,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": false
   },
@@ -7422,7 +10757,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": false
   },
@@ -7444,7 +10779,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": false
   },
@@ -7512,7 +10847,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": false
   },
@@ -7560,8 +10895,32 @@
     "drainage_erosion"
    ],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
+   "weak": false
+  },
+  {
+   "id": "c2625fcf35ce",
+   "title": "Can agrivoltaics help farmers save water and grow crops?",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbFphY25KUW1lR083LUdDTld2cjVDb0tNaThVNDVRSUZ3XzJKQXd6WDdaYWRxcElOaUlIanZJV253MHlLRW1CTm5iOE1MdE8zVkJzeXo2cUV1S3l6UFRod08yckVKS2s5Z2FPbzBPYzRPLVFsOUJpd0tqOGd4SjY5X18xTzBfSTc1OHBWSzhtcDUteEJfYUtTRVdKTHB4bDY3OGhCOHhlSWt0OVdYdy1vczBILWpua29N?oc=5",
+   "domain": "newsbreak.com",
+   "outlet": "NewsBreak: Local News & Alerts",
+   "published": "2026-11-18",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "agrivoltaics"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [
+    "farmland_loss"
+   ],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
    "weak": false
   },
   {
@@ -7610,7 +10969,7 @@
     "farmland_loss"
    ],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": false
   },
@@ -7656,7 +11015,7 @@
     "tribal"
    ],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": true
   },
@@ -7722,7 +11081,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": false
   },
@@ -7746,7 +11105,7 @@
    ],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": false
   },
@@ -7768,7 +11127,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": true
   },
@@ -7866,7 +11225,7 @@
     "tribal"
    ],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": true
   },
@@ -7912,7 +11271,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": false
   },
@@ -7958,7 +11317,7 @@
    "via_states": [],
    "cues": [],
    "score": 1,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": true
   },
@@ -7980,7 +11339,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
    "weak": true
   },
@@ -8011,6 +11370,28 @@
    "weak": false
   },
   {
+   "id": "87d80e0a3ccb",
+   "title": "Sizable Energy develops offshore storage system with 30-year-plus lifespan",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcUktZVN1RTNyT1AtTFVXdXRTLUhFY3g0UWlZMS05SG9QRURnRTVQczNIM2pxMEZCekFodHdwR2ZSUF9SNTBhT1p2TUtHS1V2ZVpXeFpFb3ppUHI3Z2xtNTRDcTVhMVpZQ3NTMlNkZk95S1lfbnk1ZnNIam9INUt5bVdscThNTkpvc2VaRlktMmNSamExNWRqVUE4SlpjdExkcFlXNXRQOW4wQjlWaDUyQw?oc=5",
+   "domain": "ess-news.com",
+   "outlet": "ESS News",
+   "published": "2026-11-17",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
    "id": "63e7999eb682",
    "title": "SECI Annuls Tender for Floating Solar and BESS Projects in Lakshadweep",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYk9HQll5OVZBcnVMT2NsWGotbHZTQ3I3QjNZR3Q5N084eDV3UWoweDhibTllYnpXRHN6bUdKZWhMaWRjUHdTQy1DeWdEM3Mzd1lUQmhTZ1pEN015Tkp6RUMzajI0TFJObXFycVBEd2FPb2hmSmk0bEFURjVDUFAxMHFteWtYYnNtdjNhSW41aTVRQkJCUjBTenlNSERwOWdBSVdtQ3hhN2pqcXpjT1M4a2hqaVNfYjJSMURtdTN5bDJuQQ?oc=5",
@@ -8028,7 +11409,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": false
   },
@@ -8054,7 +11435,7 @@
     "heat"
    ],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": false
   },
@@ -8172,7 +11553,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
    "weak": false
   },
@@ -8380,7 +11761,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": false
   },
@@ -8404,7 +11785,7 @@
     "drainage_erosion"
    ],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": false
   },
@@ -8426,7 +11807,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": false
   },
@@ -8448,7 +11829,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": false
   },
@@ -8470,7 +11851,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": false
   },
@@ -8618,7 +11999,7 @@
    ],
    "cues": [],
    "score": 3,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": false
   },
@@ -8781,7 +12162,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": false
   },
@@ -8803,7 +12184,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": false
   },
@@ -8825,7 +12206,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": true
   },
@@ -8902,6 +12283,30 @@
    "weak": false
   },
   {
+   "id": "d19bbc93f567",
+   "title": "Solar Floating Panel Market Size, Industry Share | Forecast, 2026-2034",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUjdWMFhweVUxT2MwQnhhWlBFOUNmOWdvN0xNQ1Y1SlJrYVZBRWVDSVd4QmljX1RDWjRWQzJBajZQWVJqM0pIR0N5YUJqQkhZUlBBcXhUSjBBbnlheXl2TUZ5WXFucjRjUTBpR3RPTy1NYVlJX25Ha1B6aWJKMjNyQUpKZkxVR3djTTZpOEREanBtQkNBbVE?oc=5",
+   "domain": "fortunebusinessinsights.com",
+   "outlet": "Fortune Business Insights",
+   "published": "2026-11-16",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [
+    "drainage_erosion"
+   ],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
    "id": "ca720a0ee47b",
    "title": "Residents Oppose Andong Lake Solar Project to Protect Gull Habitat",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaDBPUVBKNlJRaUFNTWFZU3F6YmxMaTFPUm1LQzVEQ1pVekpPaFFKdEt6bzVrM0Nfb2oyNTh2UmJlMHhseG9sVFlPM0lJNzdDMmo5MEhaRzNPbUZ6UGNjUTVVdWxYWWEtWkJKdU1hMExyZmljR2tUNnkxYWowdmF2dTdxNExfaTNW?oc=5",
@@ -8974,7 +12379,7 @@
     "notice_process"
    ],
    "score": 3,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": false
   },
@@ -9066,7 +12471,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": true
   },
@@ -9121,6 +12526,28 @@
    "weak": true
   },
   {
+   "id": "d20bb7420041",
+   "title": "Forget landscaping. Solar farms are now using ‘lamb-scaping’",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9pYkxOQkdFOVp1TnVTS3pCSFJSTXV0MnFPWUYzekRWUDdrMUNKNmRldG0xbF9BakpuaDZQbmltbFF5NlA2Qm51VzIwWGNWTFNyTUtBMjJEbnlMaUMySlVkQWk4MVJENnVyUzByVzF1Tjg?oc=5",
+   "domain": "ottawacitizen.com",
+   "outlet": "Ottawa Citizen",
+   "published": "2026-11-16",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_siting"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": false
+  },
+  {
    "id": "95979faef0de",
    "title": "Floating Solar Panels Market to Reach USD 323.20 Million by 2033 |",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdmJjbHJiWjAtNVpqcmhkNXRXY1hWRTg2aVRETW9Ud2VCdEh3QU4xa1cyOUxhcWRGcUxRUWdWQXQ0dE1hTGRjWk94UmFKY2xmNzdBVHdVV1FZSHk3YzBSclplSGkzRnI0YlpaeDNjTnV5Vmw5STZYVDAwdldza3NOeEVOM3dzSk9IRjhQa1FHTFVFdGFQZmpJRGRveGtwdVJQb2c?oc=5",
@@ -9162,7 +12589,7 @@
     "farmland_loss"
    ],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-08",
    "weak": true
   },
@@ -9208,7 +12635,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-16",
    "weak": false
   },
@@ -9260,7 +12687,7 @@
     "wildlife"
    ],
    "score": 1,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": true
   },
@@ -9282,7 +12709,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-16",
    "weak": false
   },
@@ -9348,7 +12775,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-16",
    "weak": false
   },
@@ -9534,6 +12961,30 @@
    "weak": true
   },
   {
+   "id": "56c9636d0f61",
+   "title": "A technical issue at JPMorgan Chase triggers online banking delays for major US banks",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQVnh6U1plN2ozM254d0l3RmJIQTFTVW45OVJubEtjWVRqdW9Pa3lpb05iU0o5NVoyekpwZGF6aEo0d2NxVUZqTFlhYmZRRlZIWlZBTDFaOHhPeE5wS2F5bUZKeTl4OWlfQmhWSm9MNHdnTGs4SkpHdTFHQlZ2Zk1fbDhKVHBnOHdVejdBQ2tkaFM4dnVFSjNHM0JvWHNucGIwQmdSZlNjdUV6c0dac0VtNjVOZjhRT052Si1HUEwwV0lxeUNBaVlHNkNoYXlvYnlENUx0ZUE5SHVuaVJ0UlpCNlZ2ZmlPcFZZcE1LdFJpUmlJWURk?oc=5",
+   "domain": "record-eagle.com",
+   "outlet": "Traverse City Record-Eagle",
+   "published": "2026-11-16",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_siting"
+   ],
+   "states": [],
+   "counties": [],
+   "via_states": [
+    "Texas"
+   ],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "weak": true
+  },
+  {
    "id": "eba921adb782",
    "title": "A crucial week for the LRCAP: what's at stake?",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aOHp5TEUxNWNDVFJoZDVZMkdwZ0FiOEhZT251ZXhqUEVtVmRsUmZaRFNQd1pHemkzbDRNYzA3UGtkM05iQWdMYkRKSXFzdlNNb0duN3V2OFN0bWE5VkF2djVaLTgwSEhPRkFQbEh3dmxSZnZDdEdFWnZPOA?oc=5",
@@ -9551,7 +13002,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-24",
    "weak": true
   },
@@ -9573,7 +13024,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": false
   },
@@ -11432,7 +14883,7 @@
    ],
    "cues": [],
    "score": 1,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-16",
    "weak": true
   },
@@ -13451,7 +16902,7 @@
    ],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-12-01",
    "weak": true
   },
@@ -16353,7 +19804,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-11-16",
    "weak": false
   },
@@ -27433,7 +30884,7 @@
     "rural_character"
    ],
    "score": 0,
-   "last_seen": "2026-10-26",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-10-19",
    "weak": true
   },
@@ -28841,7 +32292,7 @@
     "support_energy"
    ],
    "score": 1,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-10-26",
    "weak": true
   },
@@ -32965,7 +36416,7 @@
     "support_energy"
    ],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-10-12",
    "weak": true
   },
@@ -44735,7 +48186,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-09-13",
    "weak": true
   },
@@ -45675,7 +49126,7 @@
    ],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-15",
    "first_seen": "2026-09-21",
    "weak": true
   },
